@@ -1,0 +1,12 @@
+frontend/node_modules
+backend/.venv
+datasets/zenodo_road_damage
+evidence/models
+backend/runs_train
+backend/uploads
+docs
+*.db
+*.pt
+*.mp4
+__pycache__
+.pytest_cache
