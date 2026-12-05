@@ -43,7 +43,7 @@ Open the official Google Slides template from the Hack2skill Resources page, pop
 
 - **Slide 1 — Title & Team**:
   - *SafeRoute: Visual Task Factory & Model Evaluation for Pedestrian Road-Hazard Intelligence*
-  - Track 2: Visual Task Factory | Team Name & Members
+  - Track 2: Visual Task Factory | Team Name: **QUAD** | Team Leader: **Bhavya Sri**
 - **Slide 2 — Why This Visual Problem Matters**:
   - Potholes and cracked surfaces create severe safety and accessibility hazards for pedestrians, wheelchair users, and the elderly.
   - Deploying unverified vision detectors directly into civic routing causes false alarms (shadows/manholes) and missed hazards.
