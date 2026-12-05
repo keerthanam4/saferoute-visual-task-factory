@@ -1,0 +1,2 @@
+# Optional: real YOLO detection. Set YOLO_WEIGHTS=/path/to/your_hazard_model.pt
+ultralytics>=8.2

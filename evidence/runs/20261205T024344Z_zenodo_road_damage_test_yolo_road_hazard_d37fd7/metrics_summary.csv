@@ -1,0 +1,2 @@
+run_id,model_id,dataset_id,split,scope,gt_count,tp,fp,fn,precision,recall,f1_score,mean_iou,ap_at_0_5,ap_at_0_5_0_95,avg_ms_per_image,throughput_fps
+20261205T024344Z_zenodo_road_damage_test_yolo_road_hazard_d37fd7,yolo_road_hazard,zenodo_road_damage,test,UNAVAILABLE,,,,,,,,,,,,

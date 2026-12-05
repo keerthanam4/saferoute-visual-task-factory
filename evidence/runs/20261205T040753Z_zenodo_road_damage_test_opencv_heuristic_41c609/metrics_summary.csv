@@ -1,0 +1,4 @@
+run_id,model_id,dataset_id,split,scope,gt_count,tp,fp,fn,precision,recall,f1_score,mean_iou,ap_at_0_5,ap_at_0_5_0_95,avg_ms_per_image,throughput_fps
+20261205T040753Z_zenodo_road_damage_test_opencv_heuristic_41c609,opencv_heuristic,zenodo_road_damage,test,OVERALL,447,0,77,447,0.0,0.0,0.0,,0.0,0.0,6.135,163.01
+20261205T040753Z_zenodo_road_damage_test_opencv_heuristic_41c609,opencv_heuristic,zenodo_road_damage,test,pothole,161,0,70,161,0.0,0.0,0.0,,0.0,0.0,6.135,163.01
+20261205T040753Z_zenodo_road_damage_test_opencv_heuristic_41c609,opencv_heuristic,zenodo_road_damage,test,road_crack,286,0,7,286,0.0,0.0,0.0,,0.0,0.0,6.135,163.01

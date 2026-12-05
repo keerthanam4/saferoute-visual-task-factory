@@ -1,0 +1,696 @@
+{
+  "metadata": {
+    "dataset_id": "sample_road_hazards",
+    "name": "SafeRoute Synthetic Road-Hazard Sample Fixture",
+    "version": "1.0.0-sample",
+    "source_url": "local://datasets/sample_road_hazards",
+    "license": "MIT (Repository Synthetic Sample Fixture)",
+    "permitted_use": "Software testing, pipeline verification, and schema demonstration only; NOT real-world accuracy evidence.",
+    "download_date": "2026-12-04",
+    "annotation_format": "saferoute_json",
+    "classes": [
+      "pothole",
+      "road_crack"
+    ],
+    "is_synthetic_sample": true,
+    "notes": "Explicitly synthetic development fixture covering daylight, low_light, blurry, low_res, shadow contrast, small/large hazards, and clean negative road scenes."
+  },
+  "split_policy": {
+    "ratios": {
+      "train": 0.5,
+      "val": 0.2,
+      "test": 0.3
+    },
+    "seed": 42,
+    "group_by": "group_id+md5",
+    "test_locked": true,
+    "test_image_ids": [
+      "loc_02_a",
+      "loc_02_b",
+      "loc_03_a",
+      "loc_03_b",
+      "loc_08_a",
+      "loc_08_b"
+    ],
+    "counts": {
+      "train": 8,
+      "val": 4,
+      "test": 6
+    }
+  },
+  "images": [
+    {
+      "image_id": "loc_01_a",
+      "file_name": "loc_01_a.jpg",
+      "rel_path": "images/loc_01_a.jpg",
+      "width": 640,
+      "height": 480,
+      "md5": "2d57e9cd460ea4ababa847262a6c372b",
+      "group_id": "loc_01",
+      "split": "val",
+      "conditions": {
+        "brightness_mean": 135.89,
+        "lighting": "daylight_normal",
+        "contrast_std": 26.85,
+        "contrast_level": "normal_contrast",
+        "blur_laplacian_var": 711.56,
+        "blur_level": "sharp",
+        "resolution_bucket": "standard_res",
+        "occlusion": "unavailable",
+        "viewpoint": "unavailable",
+        "derivation_method": "pixel_statistics_v1"
+      },
+      "annotations": [
+        {
+          "class_name": "pothole",
+          "bbox_xyxy": [
+            220.0,
+            260.0,
+            380.0,
+            360.0
+          ],
+          "raw_class": "pothole",
+          "area_px": 16000.0,
+          "size_bucket": "large",
+          "occluded": null,
+          "viewpoint": null
+        }
+      ]
+    },
+    {
+      "image_id": "loc_01_b",
+      "file_name": "loc_01_b.jpg",
+      "rel_path": "images/loc_01_b.jpg",
+      "width": 640,
+      "height": 480,
+      "md5": "18c3e7e1ceed8cc4846141c54022b137",
+      "group_id": "loc_01",
+      "split": "val",
+      "conditions": {
+        "brightness_mean": 136.63,
+        "lighting": "daylight_normal",
+        "contrast_std": 25.23,
+        "contrast_level": "normal_contrast",
+        "blur_laplacian_var": 713.2,
+        "blur_level": "sharp",
+        "resolution_bucket": "standard_res",
+        "occlusion": "unavailable",
+        "viewpoint": "unavailable",
+        "derivation_method": "pixel_statistics_v1"
+      },
+      "annotations": [
+        {
+          "class_name": "pothole",
+          "bbox_xyxy": [
+            260.0,
+            280.0,
+            410.0,
+            370.0
+          ],
+          "raw_class": "pothole",
+          "area_px": 13500.0,
+          "size_bucket": "large",
+          "occluded": null,
+          "viewpoint": null
+        }
+      ]
+    },
+    {
+      "image_id": "loc_02_a",
+      "file_name": "loc_02_a.jpg",
+      "rel_path": "images/loc_02_a.jpg",
+      "width": 640,
+      "height": 480,
+      "md5": "210bd5ce79b4e115bfbcb5cc0b56e524",
+      "group_id": "loc_02",
+      "split": "test",
+      "conditions": {
+        "brightness_mean": 136.56,
+        "lighting": "daylight_normal",
+        "contrast_std": 25.34,
+        "contrast_level": "normal_contrast",
+        "blur_laplacian_var": 1645.22,
+        "blur_level": "sharp",
+        "resolution_bucket": "standard_res",
+        "occlusion": "unavailable",
+        "viewpoint": "unavailable",
+        "derivation_method": "pixel_statistics_v1"
+      },
+      "annotations": [
+        {
+          "class_name": "road_crack",
+          "bbox_xyxy": [
+            120.0,
+            240.0,
+            520.0,
+            430.0
+          ],
+          "raw_class": "road_crack",
+          "area_px": 76000.0,
+          "size_bucket": "large",
+          "occluded": null,
+          "viewpoint": null
+        }
+      ]
+    },
+    {
+      "image_id": "loc_02_b",
+      "file_name": "loc_02_b.jpg",
+      "rel_path": "images/loc_02_b.jpg",
+      "width": 640,
+      "height": 480,
+      "md5": "9135aabeb3d78fd7f646c28a2981ed69",
+      "group_id": "loc_02",
+      "split": "test",
+      "conditions": {
+        "brightness_mean": 136.11,
+        "lighting": "daylight_normal",
+        "contrast_std": 26.31,
+        "contrast_level": "normal_contrast",
+        "blur_laplacian_var": 1740.79,
+        "blur_level": "sharp",
+        "resolution_bucket": "standard_res",
+        "occlusion": "unavailable",
+        "viewpoint": "unavailable",
+        "derivation_method": "pixel_statistics_v1"
+      },
+      "annotations": [
+        {
+          "class_name": "road_crack",
+          "bbox_xyxy": [
+            90.0,
+            250.0,
+            540.0,
+            440.0
+          ],
+          "raw_class": "road_crack",
+          "area_px": 85500.0,
+          "size_bucket": "large",
+          "occluded": null,
+          "viewpoint": null
+        }
+      ]
+    },
+    {
+      "image_id": "loc_03_a",
+      "file_name": "loc_03_a.jpg",
+      "rel_path": "images/loc_03_a.jpg",
+      "width": 640,
+      "height": 480,
+      "md5": "9d5873311eab5ce01def969c1ea78fcd",
+      "group_id": "loc_03",
+      "split": "test",
+      "conditions": {
+        "brightness_mean": 135.05,
+        "lighting": "daylight_normal",
+        "contrast_std": 28.47,
+        "contrast_level": "normal_contrast",
+        "blur_laplacian_var": 1311.05,
+        "blur_level": "sharp",
+        "resolution_bucket": "standard_res",
+        "occlusion": "unavailable",
+        "viewpoint": "unavailable",
+        "derivation_method": "pixel_statistics_v1"
+      },
+      "annotations": [
+        {
+          "class_name": "pothole",
+          "bbox_xyxy": [
+            160.0,
+            270.0,
+            290.0,
+            350.0
+          ],
+          "raw_class": "pothole",
+          "area_px": 10400.0,
+          "size_bucket": "large",
+          "occluded": null,
+          "viewpoint": null
+        },
+        {
+          "class_name": "road_crack",
+          "bbox_xyxy": [
+            360.0,
+            250.0,
+            580.0,
+            420.0
+          ],
+          "raw_class": "road_crack",
+          "area_px": 37400.0,
+          "size_bucket": "large",
+          "occluded": null,
+          "viewpoint": null
+        }
+      ]
+    },
+    {
+      "image_id": "loc_03_b",
+      "file_name": "loc_03_b.jpg",
+      "rel_path": "images/loc_03_b.jpg",
+      "width": 640,
+      "height": 480,
+      "md5": "8e8a5c146d3d4a7f580a0c332602e0d8",
+      "group_id": "loc_03",
+      "split": "test",
+      "conditions": {
+        "brightness_mean": 140.75,
+        "lighting": "daylight_normal",
+        "contrast_std": 12.29,
+        "contrast_level": "normal_contrast",
+        "blur_laplacian_var": 701.16,
+        "blur_level": "sharp",
+        "resolution_bucket": "standard_res",
+        "occlusion": "unavailable",
+        "viewpoint": "unavailable",
+        "derivation_method": "pixel_statistics_v1"
+      },
+      "annotations": []
+    },
+    {
+      "image_id": "loc_04_a",
+      "file_name": "loc_04_a.jpg",
+      "rel_path": "images/loc_04_a.jpg",
+      "width": 640,
+      "height": 480,
+      "md5": "35b5c92ce3d78edc3eeb41904b3fc2be",
+      "group_id": "loc_04",
+      "split": "train",
+      "conditions": {
+        "brightness_mean": 56.34,
+        "lighting": "low_light",
+        "contrast_std": 14.83,
+        "contrast_level": "normal_contrast",
+        "blur_laplacian_var": 684.95,
+        "blur_level": "sharp",
+        "resolution_bucket": "standard_res",
+        "occlusion": "unavailable",
+        "viewpoint": "unavailable",
+        "derivation_method": "pixel_statistics_v1"
+      },
+      "annotations": [
+        {
+          "class_name": "pothole",
+          "bbox_xyxy": [
+            250.0,
+            260.0,
+            390.0,
+            355.0
+          ],
+          "raw_class": "pothole",
+          "area_px": 13300.0,
+          "size_bucket": "large",
+          "occluded": null,
+          "viewpoint": null
+        }
+      ]
+    },
+    {
+      "image_id": "loc_04_b",
+      "file_name": "loc_04_b.jpg",
+      "rel_path": "images/loc_04_b.jpg",
+      "width": 640,
+      "height": 480,
+      "md5": "4c8e73943065aaea9d71a35b35a25c9f",
+      "group_id": "loc_04",
+      "split": "train",
+      "conditions": {
+        "brightness_mean": 56.86,
+        "lighting": "low_light",
+        "contrast_std": 13.5,
+        "contrast_level": "normal_contrast",
+        "blur_laplacian_var": 719.42,
+        "blur_level": "sharp",
+        "resolution_bucket": "standard_res",
+        "occlusion": "unavailable",
+        "viewpoint": "unavailable",
+        "derivation_method": "pixel_statistics_v1"
+      },
+      "annotations": [
+        {
+          "class_name": "road_crack",
+          "bbox_xyxy": [
+            140.0,
+            260.0,
+            500.0,
+            420.0
+          ],
+          "raw_class": "road_crack",
+          "area_px": 57600.0,
+          "size_bucket": "large",
+          "occluded": null,
+          "viewpoint": null
+        }
+      ]
+    },
+    {
+      "image_id": "loc_05_a",
+      "file_name": "loc_05_a.jpg",
+      "rel_path": "images/loc_05_a.jpg",
+      "width": 640,
+      "height": 480,
+      "md5": "256ddd361d87241c57672909f1cac342",
+      "group_id": "loc_05",
+      "split": "train",
+      "conditions": {
+        "brightness_mean": 136.69,
+        "lighting": "daylight_normal",
+        "contrast_std": 23.99,
+        "contrast_level": "normal_contrast",
+        "blur_laplacian_var": 0.94,
+        "blur_level": "blurry",
+        "resolution_bucket": "standard_res",
+        "occlusion": "unavailable",
+        "viewpoint": "unavailable",
+        "derivation_method": "pixel_statistics_v1"
+      },
+      "annotations": [
+        {
+          "class_name": "pothole",
+          "bbox_xyxy": [
+            210.0,
+            270.0,
+            350.0,
+            365.0
+          ],
+          "raw_class": "pothole",
+          "area_px": 13300.0,
+          "size_bucket": "large",
+          "occluded": null,
+          "viewpoint": null
+        }
+      ]
+    },
+    {
+      "image_id": "loc_05_b",
+      "file_name": "loc_05_b.jpg",
+      "rel_path": "images/loc_05_b.jpg",
+      "width": 640,
+      "height": 480,
+      "md5": "fcaf5d6f65a9e1ef9235a3ab2f84c30c",
+      "group_id": "loc_05",
+      "split": "train",
+      "conditions": {
+        "brightness_mean": 140.74,
+        "lighting": "daylight_normal",
+        "contrast_std": 10.72,
+        "contrast_level": "normal_contrast",
+        "blur_laplacian_var": 0.84,
+        "blur_level": "blurry",
+        "resolution_bucket": "standard_res",
+        "occlusion": "unavailable",
+        "viewpoint": "unavailable",
+        "derivation_method": "pixel_statistics_v1"
+      },
+      "annotations": []
+    },
+    {
+      "image_id": "loc_06_a",
+      "file_name": "loc_06_a.jpg",
+      "rel_path": "images/loc_06_a.jpg",
+      "width": 320,
+      "height": 240,
+      "md5": "23922c027dd8969be28fcb75ea91af61",
+      "group_id": "loc_06",
+      "split": "train",
+      "conditions": {
+        "brightness_mean": 135.17,
+        "lighting": "daylight_normal",
+        "contrast_std": 28.17,
+        "contrast_level": "normal_contrast",
+        "blur_laplacian_var": 759.89,
+        "blur_level": "sharp",
+        "resolution_bucket": "low_res",
+        "occlusion": "unavailable",
+        "viewpoint": "unavailable",
+        "derivation_method": "pixel_statistics_v1"
+      },
+      "annotations": [
+        {
+          "class_name": "pothole",
+          "bbox_xyxy": [
+            110.0,
+            130.0,
+            190.0,
+            185.0
+          ],
+          "raw_class": "pothole",
+          "area_px": 4400.0,
+          "size_bucket": "medium",
+          "occluded": null,
+          "viewpoint": null
+        }
+      ]
+    },
+    {
+      "image_id": "loc_06_b",
+      "file_name": "loc_06_b.jpg",
+      "rel_path": "images/loc_06_b.jpg",
+      "width": 320,
+      "height": 240,
+      "md5": "65d891cb966ca09bfbcadeff5d69cbb2",
+      "group_id": "loc_06",
+      "split": "train",
+      "conditions": {
+        "brightness_mean": 131.2,
+        "lighting": "daylight_normal",
+        "contrast_std": 34.87,
+        "contrast_level": "normal_contrast",
+        "blur_laplacian_var": 2965.72,
+        "blur_level": "sharp",
+        "resolution_bucket": "low_res",
+        "occlusion": "unavailable",
+        "viewpoint": "unavailable",
+        "derivation_method": "pixel_statistics_v1"
+      },
+      "annotations": [
+        {
+          "class_name": "road_crack",
+          "bbox_xyxy": [
+            40.0,
+            120.0,
+            280.0,
+            220.0
+          ],
+          "raw_class": "road_crack",
+          "area_px": 24000.0,
+          "size_bucket": "large",
+          "occluded": null,
+          "viewpoint": null
+        }
+      ]
+    },
+    {
+      "image_id": "loc_07_a",
+      "file_name": "loc_07_a.jpg",
+      "rel_path": "images/loc_07_a.jpg",
+      "width": 640,
+      "height": 480,
+      "md5": "240ba59ff6bbb41fa3571067ef7121c2",
+      "group_id": "loc_07",
+      "split": "train",
+      "conditions": {
+        "brightness_mean": 110.02,
+        "lighting": "daylight_normal",
+        "contrast_std": 49.84,
+        "contrast_level": "normal_contrast",
+        "blur_laplacian_var": 537.76,
+        "blur_level": "sharp",
+        "resolution_bucket": "standard_res",
+        "occlusion": "unavailable",
+        "viewpoint": "unavailable",
+        "derivation_method": "pixel_statistics_v1"
+      },
+      "annotations": [
+        {
+          "class_name": "pothole",
+          "bbox_xyxy": [
+            310.0,
+            275.0,
+            440.0,
+            365.0
+          ],
+          "raw_class": "pothole",
+          "area_px": 11700.0,
+          "size_bucket": "large",
+          "occluded": null,
+          "viewpoint": null
+        }
+      ]
+    },
+    {
+      "image_id": "loc_07_b",
+      "file_name": "loc_07_b.jpg",
+      "rel_path": "images/loc_07_b.jpg",
+      "width": 640,
+      "height": 480,
+      "md5": "cdc1b9667b8871a8027b930d31fd588d",
+      "group_id": "loc_07",
+      "split": "train",
+      "conditions": {
+        "brightness_mean": 113.61,
+        "lighting": "daylight_normal",
+        "contrast_std": 47.49,
+        "contrast_level": "normal_contrast",
+        "blur_laplacian_var": 537.38,
+        "blur_level": "sharp",
+        "resolution_bucket": "standard_res",
+        "occlusion": "unavailable",
+        "viewpoint": "unavailable",
+        "derivation_method": "pixel_statistics_v1"
+      },
+      "annotations": []
+    },
+    {
+      "image_id": "loc_08_a",
+      "file_name": "loc_08_a.jpg",
+      "rel_path": "images/loc_08_a.jpg",
+      "width": 640,
+      "height": 480,
+      "md5": "6b1942573ef51d87a886b9f0edd3ca63",
+      "group_id": "loc_08",
+      "split": "test",
+      "conditions": {
+        "brightness_mean": 140.2,
+        "lighting": "daylight_normal",
+        "contrast_std": 14.61,
+        "contrast_level": "normal_contrast",
+        "blur_laplacian_var": 708.5,
+        "blur_level": "sharp",
+        "resolution_bucket": "standard_res",
+        "occlusion": "unavailable",
+        "viewpoint": "unavailable",
+        "derivation_method": "pixel_statistics_v1"
+      },
+      "annotations": [
+        {
+          "class_name": "pothole",
+          "bbox_xyxy": [
+            280.0,
+            295.0,
+            325.0,
+            330.0
+          ],
+          "raw_class": "pothole",
+          "area_px": 1575.0,
+          "size_bucket": "medium",
+          "occluded": null,
+          "viewpoint": null
+        }
+      ]
+    },
+    {
+      "image_id": "loc_08_b",
+      "file_name": "loc_08_b.jpg",
+      "rel_path": "images/loc_08_b.jpg",
+      "width": 640,
+      "height": 480,
+      "md5": "1ba51f9acba41c6104d0dda146d60df2",
+      "group_id": "loc_08",
+      "split": "test",
+      "conditions": {
+        "brightness_mean": 129.79,
+        "lighting": "daylight_normal",
+        "contrast_std": 37.15,
+        "contrast_level": "normal_contrast",
+        "blur_laplacian_var": 689.92,
+        "blur_level": "sharp",
+        "resolution_bucket": "standard_res",
+        "occlusion": "unavailable",
+        "viewpoint": "unavailable",
+        "derivation_method": "pixel_statistics_v1"
+      },
+      "annotations": [
+        {
+          "class_name": "pothole",
+          "bbox_xyxy": [
+            190.0,
+            250.0,
+            420.0,
+            410.0
+          ],
+          "raw_class": "pothole",
+          "area_px": 36800.0,
+          "size_bucket": "large",
+          "occluded": null,
+          "viewpoint": null
+        }
+      ]
+    },
+    {
+      "image_id": "loc_09_a",
+      "file_name": "loc_09_a.jpg",
+      "rel_path": "images/loc_09_a.jpg",
+      "width": 640,
+      "height": 480,
+      "md5": "bf0721141000877fe03e3d2b0b744754",
+      "group_id": "loc_09",
+      "split": "val",
+      "conditions": {
+        "brightness_mean": 136.42,
+        "lighting": "daylight_normal",
+        "contrast_std": 25.73,
+        "contrast_level": "normal_contrast",
+        "blur_laplacian_var": 709.1,
+        "blur_level": "sharp",
+        "resolution_bucket": "standard_res",
+        "occlusion": "unavailable",
+        "viewpoint": "unavailable",
+        "derivation_method": "pixel_statistics_v1"
+      },
+      "annotations": [
+        {
+          "class_name": "pothole",
+          "bbox_xyxy": [
+            240.0,
+            265.0,
+            390.0,
+            360.0
+          ],
+          "raw_class": "pothole",
+          "area_px": 14250.0,
+          "size_bucket": "large",
+          "occluded": null,
+          "viewpoint": null
+        }
+      ]
+    },
+    {
+      "image_id": "loc_09_b",
+      "file_name": "loc_09_b.jpg",
+      "rel_path": "images/loc_09_b.jpg",
+      "width": 640,
+      "height": 480,
+      "md5": "18e7c8bbebd9e9ed97e9b76984235050",
+      "group_id": "loc_09",
+      "split": "val",
+      "conditions": {
+        "brightness_mean": 136.37,
+        "lighting": "daylight_normal",
+        "contrast_std": 25.73,
+        "contrast_level": "normal_contrast",
+        "blur_laplacian_var": 1679.19,
+        "blur_level": "sharp",
+        "resolution_bucket": "standard_res",
+        "occlusion": "unavailable",
+        "viewpoint": "unavailable",
+        "derivation_method": "pixel_statistics_v1"
+      },
+      "annotations": [
+        {
+          "class_name": "road_crack",
+          "bbox_xyxy": [
+            100.0,
+            245.0,
+            520.0,
+            435.0
+          ],
+          "raw_class": "road_crack",
+          "area_px": 79800.0,
+          "size_bucket": "large",
+          "occluded": null,
+          "viewpoint": null
+        }
+      ]
+    }
+  ]
+}

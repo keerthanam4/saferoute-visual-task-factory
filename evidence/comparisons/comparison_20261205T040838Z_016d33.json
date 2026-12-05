@@ -1,0 +1,1157 @@
+{
+  "total_runs": 2,
+  "completed_runs": 2,
+  "best_model": {
+    "run_id": "20261205T040804Z_zenodo_road_damage_test_yolo_road_hazard_e49d3d",
+    "model_id": "yolo_road_hazard",
+    "model_name": "YOLOv8 Road-Hazard Detector",
+    "is_trained_model": true,
+    "mAP@0.5": 0.0709,
+    "f1_score": 0.146,
+    "note": "Selected strictly from completed evaluation runs on the same test set."
+  },
+  "runs": [
+    {
+      "run_id": "20261205T040804Z_zenodo_road_damage_test_yolo_road_hazard_e49d3d",
+      "created_at": "2026-12-05T04:08:37.782611+00:00",
+      "status": "completed",
+      "unavailable_reason": null,
+      "dataset_id": "zenodo_road_damage",
+      "dataset_version": "1.0.0",
+      "is_synthetic_sample": false,
+      "split": "test",
+      "model_id": "yolo_road_hazard",
+      "model_name": "YOLOv8 Road-Hazard Detector",
+      "model_type": "trained_object_detector",
+      "is_trained_model": true,
+      "iou_threshold": 0.5,
+      "confidence_threshold": 0.25,
+      "precision": 0.6066,
+      "recall": 0.083,
+      "f1_score": 0.146,
+      "mAP@0.5": 0.0709,
+      "mAP@0.5:0.95": 0.0219,
+      "false_positive_count": 24,
+      "false_negative_count": 409,
+      "avg_inference_ms_per_image": 105.833,
+      "throughput_img_per_sec": 9.45
+    },
+    {
+      "run_id": "20261205T040753Z_zenodo_road_damage_test_opencv_heuristic_41c609",
+      "created_at": "2026-12-05T04:07:58.544197+00:00",
+      "status": "completed",
+      "unavailable_reason": null,
+      "dataset_id": "zenodo_road_damage",
+      "dataset_version": "1.0.0",
+      "is_synthetic_sample": false,
+      "split": "test",
+      "model_id": "opencv_heuristic",
+      "model_name": "OpenCV Classical Heuristic Baseline",
+      "model_type": "classical_cv_baseline",
+      "is_trained_model": false,
+      "iou_threshold": 0.5,
+      "confidence_threshold": 0.35,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1_score": 0.0,
+      "mAP@0.5": 0.0,
+      "mAP@0.5:0.95": 0.0,
+      "false_positive_count": 77,
+      "false_negative_count": 447,
+      "avg_inference_ms_per_image": 6.135,
+      "throughput_img_per_sec": 163.01
+    }
+  ],
+  "disagreements": [
+    {
+      "image_id": "vlcsnap-00064",
+      "rel_path": "images/vlcsnap-00064.jpg",
+      "primary_classes": [
+        "road_crack"
+      ],
+      "other_classes": [],
+      "primary_count": 1,
+      "other_count": 0
+    },
+    {
+      "image_id": "vlcsnap-00065",
+      "rel_path": "images/vlcsnap-00065.jpg",
+      "primary_classes": [
+        "pothole"
+      ],
+      "other_classes": [],
+      "primary_count": 1,
+      "other_count": 0
+    },
+    {
+      "image_id": "vlcsnap-00066",
+      "rel_path": "images/vlcsnap-00066.jpg",
+      "primary_classes": [
+        "road_crack"
+      ],
+      "other_classes": [],
+      "primary_count": 1,
+      "other_count": 0
+    },
+    {
+      "image_id": "vlcsnap-00071",
+      "rel_path": "images/vlcsnap-00071.jpg",
+      "primary_classes": [
+        "road_crack"
+      ],
+      "other_classes": [],
+      "primary_count": 1,
+      "other_count": 0
+    },
+    {
+      "image_id": "vlcsnap-00072",
+      "rel_path": "images/vlcsnap-00072.jpg",
+      "primary_classes": [
+        "road_crack"
+      ],
+      "other_classes": [],
+      "primary_count": 1,
+      "other_count": 0
+    },
+    {
+      "image_id": "vlcsnap-00120",
+      "rel_path": "images/vlcsnap-00120.jpg",
+      "primary_classes": [
+        "road_crack"
+      ],
+      "other_classes": [],
+      "primary_count": 1,
+      "other_count": 0
+    },
+    {
+      "image_id": "vlcsnap-00121",
+      "rel_path": "images/vlcsnap-00121.jpg",
+      "primary_classes": [
+        "pothole",
+        "road_crack"
+      ],
+      "other_classes": [
+        "pothole"
+      ],
+      "primary_count": 2,
+      "other_count": 1
+    },
+    {
+      "image_id": "vlcsnap-00122",
+      "rel_path": "images/vlcsnap-00122.jpg",
+      "primary_classes": [
+        "road_crack"
+      ],
+      "other_classes": [],
+      "primary_count": 2,
+      "other_count": 0
+    },
+    {
+      "image_id": "vlcsnap-00123",
+      "rel_path": "images/vlcsnap-00123.jpg",
+      "primary_classes": [
+        "road_crack"
+      ],
+      "other_classes": [],
+      "primary_count": 1,
+      "other_count": 0
+    },
+    {
+      "image_id": "vlcsnap-00124",
+      "rel_path": "images/vlcsnap-00124.jpg",
+      "primary_classes": [
+        "road_crack"
+      ],
+      "other_classes": [],
+      "primary_count": 1,
+      "other_count": 0
+    },
+    {
+      "image_id": "vlcsnap-00134",
+      "rel_path": "images/vlcsnap-00134.jpg",
+      "primary_classes": [
+        "road_crack"
+      ],
+      "other_classes": [],
+      "primary_count": 1,
+      "other_count": 0
+    },
+    {
+      "image_id": "vlcsnap-00135",
+      "rel_path": "images/vlcsnap-00135.jpg",
+      "primary_classes": [
+        "road_crack"
+      ],
+      "other_classes": [],
+      "primary_count": 1,
+      "other_count": 0
+    },
+    {
+      "image_id": "vlcsnap-00136",
+      "rel_path": "images/vlcsnap-00136.jpg",
+      "primary_classes": [
+        "road_crack"
+      ],
+      "other_classes": [],
+      "primary_count": 1,
+      "other_count": 0
+    },
+    {
+      "image_id": "vlcsnap-00165",
+      "rel_path": "images/vlcsnap-00165.jpg",
+      "primary_classes": [],
+      "other_classes": [
+        "road_crack"
+      ],
+      "primary_count": 0,
+      "other_count": 1
+    },
+    {
+      "image_id": "vlcsnap-00167",
+      "rel_path": "images/vlcsnap-00167.jpg",
+      "primary_classes": [
+        "road_crack"
+      ],
+      "other_classes": [],
+      "primary_count": 1,
+      "other_count": 0
+    },
+    {
+      "image_id": "vlcsnap-00175",
+      "rel_path": "images/vlcsnap-00175.jpg",
+      "primary_classes": [
+        "road_crack"
+      ],
+      "other_classes": [],
+      "primary_count": 1,
+      "other_count": 0
+    },
+    {
+      "image_id": "vlcsnap-00177",
+      "rel_path": "images/vlcsnap-00177.jpg",
+      "primary_classes": [
+        "road_crack"
+      ],
+      "other_classes": [],
+      "primary_count": 1,
+      "other_count": 0
+    },
+    {
+      "image_id": "vlcsnap-00201",
+      "rel_path": "images/vlcsnap-00201.jpg",
+      "primary_classes": [],
+      "other_classes": [
+        "road_crack"
+      ],
+      "primary_count": 0,
+      "other_count": 1
+    },
+    {
+      "image_id": "vlcsnap-00205",
+      "rel_path": "images/vlcsnap-00205.jpg",
+      "primary_classes": [],
+      "other_classes": [
+        "road_crack"
+      ],
+      "primary_count": 0,
+      "other_count": 1
+    },
+    {
+      "image_id": "vlcsnap-00208",
+      "rel_path": "images/vlcsnap-00208.jpg",
+      "primary_classes": [
+        "road_crack"
+      ],
+      "other_classes": [],
+      "primary_count": 1,
+      "other_count": 0
+    },
+    {
+      "image_id": "vlcsnap-00214",
+      "rel_path": "images/vlcsnap-00214.jpg",
+      "primary_classes": [],
+      "other_classes": [
+        "pothole"
+      ],
+      "primary_count": 0,
+      "other_count": 1
+    },
+    {
+      "image_id": "vlcsnap-2025-02-18-23h30m06s450",
+      "rel_path": "images/vlcsnap-2025-02-18-23h30m06s450.jpg",
+      "primary_classes": [],
+      "other_classes": [
+        "pothole"
+      ],
+      "primary_count": 0,
+      "other_count": 1
+    },
+    {
+      "image_id": "vlcsnap-2025-02-18-23h30m06s580",
+      "rel_path": "images/vlcsnap-2025-02-18-23h30m06s580.jpg",
+      "primary_classes": [],
+      "other_classes": [
+        "pothole"
+      ],
+      "primary_count": 0,
+      "other_count": 1
+    },
+    {
+      "image_id": "vlcsnap-2025-02-18-23h30m22s178",
+      "rel_path": "images/vlcsnap-2025-02-18-23h30m22s178.jpg",
+      "primary_classes": [],
+      "other_classes": [
+        "pothole"
+      ],
+      "primary_count": 0,
+      "other_count": 3
+    },
+    {
+      "image_id": "vlcsnap-2025-02-18-23h30m22s402",
+      "rel_path": "images/vlcsnap-2025-02-18-23h30m22s402.jpg",
+      "primary_classes": [],
+      "other_classes": [
+        "pothole"
+      ],
+      "primary_count": 0,
+      "other_count": 3
+    },
+    {
+      "image_id": "vlcsnap-2025-02-18-23h30m22s632",
+      "rel_path": "images/vlcsnap-2025-02-18-23h30m22s632.jpg",
+      "primary_classes": [],
+      "other_classes": [
+        "pothole"
+      ],
+      "primary_count": 0,
+      "other_count": 1
+    },
+    {
+      "image_id": "vlcsnap-2025-02-18-23h30m29s418",
+      "rel_path": "images/vlcsnap-2025-02-18-23h30m29s418.jpg",
+      "primary_classes": [],
+      "other_classes": [
+        "pothole"
+      ],
+      "primary_count": 0,
+      "other_count": 1
+    },
+    {
+      "image_id": "vlcsnap-2025-02-18-23h30m29s649",
+      "rel_path": "images/vlcsnap-2025-02-18-23h30m29s649.jpg",
+      "primary_classes": [],
+      "other_classes": [
+        "pothole"
+      ],
+      "primary_count": 0,
+      "other_count": 1
+    },
+    {
+      "image_id": "vlcsnap-2025-02-18-23h30m33s376",
+      "rel_path": "images/vlcsnap-2025-02-18-23h30m33s376.jpg",
+      "primary_classes": [],
+      "other_classes": [
+        "pothole"
+      ],
+      "primary_count": 0,
+      "other_count": 1
+    },
+    {
+      "image_id": "vlcsnap-2025-02-18-23h30m33s636",
+      "rel_path": "images/vlcsnap-2025-02-18-23h30m33s636.jpg",
+      "primary_classes": [],
+      "other_classes": [
+        "pothole"
+      ],
+      "primary_count": 0,
+      "other_count": 1
+    },
+    {
+      "image_id": "vlcsnap-2025-02-19-13h52m44s869",
+      "rel_path": "images/vlcsnap-2025-02-19-13h52m44s869.jpg",
+      "primary_classes": [
+        "pothole"
+      ],
+      "other_classes": [],
+      "primary_count": 1,
+      "other_count": 0
+    },
+    {
+      "image_id": "vlcsnap-2025-02-19-13h52m49s424",
+      "rel_path": "images/vlcsnap-2025-02-19-13h52m49s424.jpg",
+      "primary_classes": [
+        "pothole"
+      ],
+      "other_classes": [],
+      "primary_count": 1,
+      "other_count": 0
+    },
+    {
+      "image_id": "vlcsnap-2025-02-19-13h52m55s313",
+      "rel_path": "images/vlcsnap-2025-02-19-13h52m55s313.jpg",
+      "primary_classes": [
+        "pothole"
+      ],
+      "other_classes": [],
+      "primary_count": 1,
+      "other_count": 0
+    },
+    {
+      "image_id": "vlcsnap-2025-02-19-13h52m57s218",
+      "rel_path": "images/vlcsnap-2025-02-19-13h52m57s218.jpg",
+      "primary_classes": [
+        "pothole"
+      ],
+      "other_classes": [],
+      "primary_count": 1,
+      "other_count": 0
+    },
+    {
+      "image_id": "vlcsnap-2025-02-19-13h53m01s070",
+      "rel_path": "images/vlcsnap-2025-02-19-13h53m01s070.jpg",
+      "primary_classes": [
+        "pothole"
+      ],
+      "other_classes": [],
+      "primary_count": 1,
+      "other_count": 0
+    },
+    {
+      "image_id": "vlcsnap-2025-02-19-13h53m02s335",
+      "rel_path": "images/vlcsnap-2025-02-19-13h53m02s335.jpg",
+      "primary_classes": [
+        "pothole"
+      ],
+      "other_classes": [],
+      "primary_count": 1,
+      "other_count": 0
+    },
+    {
+      "image_id": "vlcsnap-2025-02-19-13h53m04s962",
+      "rel_path": "images/vlcsnap-2025-02-19-13h53m04s962.jpg",
+      "primary_classes": [],
+      "other_classes": [
+        "pothole"
+      ],
+      "primary_count": 0,
+      "other_count": 1
+    },
+    {
+      "image_id": "vlcsnap-2025-02-19-13h53m18s160",
+      "rel_path": "images/vlcsnap-2025-02-19-13h53m18s160.jpg",
+      "primary_classes": [
+        "pothole"
+      ],
+      "other_classes": [],
+      "primary_count": 1,
+      "other_count": 0
+    },
+    {
+      "image_id": "vlcsnap-2025-02-19-13h53m32s539",
+      "rel_path": "images/vlcsnap-2025-02-19-13h53m32s539.jpg",
+      "primary_classes": [
+        "pothole"
+      ],
+      "other_classes": [],
+      "primary_count": 1,
+      "other_count": 0
+    },
+    {
+      "image_id": "vlcsnap-2025-02-19-13h54m19s086",
+      "rel_path": "images/vlcsnap-2025-02-19-13h54m19s086.jpg",
+      "primary_classes": [],
+      "other_classes": [
+        "pothole"
+      ],
+      "primary_count": 0,
+      "other_count": 1
+    },
+    {
+      "image_id": "vlcsnap-2025-02-19-13h54m22s478",
+      "rel_path": "images/vlcsnap-2025-02-19-13h54m22s478.jpg",
+      "primary_classes": [],
+      "other_classes": [
+        "pothole"
+      ],
+      "primary_count": 0,
+      "other_count": 1
+    },
+    {
+      "image_id": "vlcsnap-2025-02-19-14h05m09s849",
+      "rel_path": "images/vlcsnap-2025-02-19-14h05m09s849.jpg",
+      "primary_classes": [],
+      "other_classes": [
+        "pothole"
+      ],
+      "primary_count": 0,
+      "other_count": 1
+    },
+    {
+      "image_id": "vlcsnap-2025-02-19-14h05m11s136",
+      "rel_path": "images/vlcsnap-2025-02-19-14h05m11s136.jpg",
+      "primary_classes": [],
+      "other_classes": [
+        "pothole"
+      ],
+      "primary_count": 0,
+      "other_count": 1
+    },
+    {
+      "image_id": "vlcsnap-2025-02-19-14h06m18s450",
+      "rel_path": "images/vlcsnap-2025-02-19-14h06m18s450.jpg",
+      "primary_classes": [],
+      "other_classes": [
+        "pothole"
+      ],
+      "primary_count": 0,
+      "other_count": 1
+    },
+    {
+      "image_id": "vlcsnap-2025-02-19-14h06m48s938",
+      "rel_path": "images/vlcsnap-2025-02-19-14h06m48s938.jpg",
+      "primary_classes": [],
+      "other_classes": [
+        "pothole"
+      ],
+      "primary_count": 0,
+      "other_count": 1
+    },
+    {
+      "image_id": "vlcsnap-2025-02-19-14h06m58s511",
+      "rel_path": "images/vlcsnap-2025-02-19-14h06m58s511.jpg",
+      "primary_classes": [
+        "pothole"
+      ],
+      "other_classes": [],
+      "primary_count": 1,
+      "other_count": 0
+    },
+    {
+      "image_id": "vlcsnap-2025-02-19-14h07m10s853",
+      "rel_path": "images/vlcsnap-2025-02-19-14h07m10s853.jpg",
+      "primary_classes": [],
+      "other_classes": [
+        "pothole"
+      ],
+      "primary_count": 0,
+      "other_count": 1
+    },
+    {
+      "image_id": "vlcsnap-2025-02-19-14h07m11s728",
+      "rel_path": "images/vlcsnap-2025-02-19-14h07m11s728.jpg",
+      "primary_classes": [],
+      "other_classes": [
+        "pothole"
+      ],
+      "primary_count": 0,
+      "other_count": 1
+    },
+    {
+      "image_id": "vlcsnap-2025-02-19-14h08m40s522",
+      "rel_path": "images/vlcsnap-2025-02-19-14h08m40s522.jpg",
+      "primary_classes": [],
+      "other_classes": [
+        "pothole"
+      ],
+      "primary_count": 0,
+      "other_count": 1
+    },
+    {
+      "image_id": "vlcsnap-2025-02-19-14h08m41s845",
+      "rel_path": "images/vlcsnap-2025-02-19-14h08m41s845.jpg",
+      "primary_classes": [],
+      "other_classes": [
+        "pothole"
+      ],
+      "primary_count": 0,
+      "other_count": 1
+    },
+    {
+      "image_id": "vlcsnap-2025-02-19-14h08m51s334",
+      "rel_path": "images/vlcsnap-2025-02-19-14h08m51s334.jpg",
+      "primary_classes": [],
+      "other_classes": [
+        "pothole"
+      ],
+      "primary_count": 0,
+      "other_count": 1
+    },
+    {
+      "image_id": "vlcsnap-2025-02-19-14h30m11s265",
+      "rel_path": "images/vlcsnap-2025-02-19-14h30m11s265.jpg",
+      "primary_classes": [],
+      "other_classes": [
+        "pothole"
+      ],
+      "primary_count": 0,
+      "other_count": 1
+    },
+    {
+      "image_id": "vlcsnap-2025-02-19-14h50m11s149",
+      "rel_path": "images/vlcsnap-2025-02-19-14h50m11s149.jpg",
+      "primary_classes": [],
+      "other_classes": [
+        "pothole"
+      ],
+      "primary_count": 0,
+      "other_count": 1
+    },
+    {
+      "image_id": "vlcsnap-2025-02-19-14h51m27s247",
+      "rel_path": "images/vlcsnap-2025-02-19-14h51m27s247.jpg",
+      "primary_classes": [],
+      "other_classes": [
+        "pothole"
+      ],
+      "primary_count": 0,
+      "other_count": 1
+    },
+    {
+      "image_id": "vlcsnap-2025-02-19-14h52m00s031",
+      "rel_path": "images/vlcsnap-2025-02-19-14h52m00s031.jpg",
+      "primary_classes": [],
+      "other_classes": [
+        "pothole"
+      ],
+      "primary_count": 0,
+      "other_count": 1
+    },
+    {
+      "image_id": "vlcsnap-2025-02-19-14h52m05s088",
+      "rel_path": "images/vlcsnap-2025-02-19-14h52m05s088.jpg",
+      "primary_classes": [],
+      "other_classes": [
+        "pothole"
+      ],
+      "primary_count": 0,
+      "other_count": 1
+    },
+    {
+      "image_id": "vlcsnap-2025-02-19-14h52m06s971",
+      "rel_path": "images/vlcsnap-2025-02-19-14h52m06s971.jpg",
+      "primary_classes": [],
+      "other_classes": [
+        "pothole"
+      ],
+      "primary_count": 0,
+      "other_count": 1
+    },
+    {
+      "image_id": "vlcsnap-2025-02-19-14h52m08s273",
+      "rel_path": "images/vlcsnap-2025-02-19-14h52m08s273.jpg",
+      "primary_classes": [],
+      "other_classes": [
+        "pothole"
+      ],
+      "primary_count": 0,
+      "other_count": 1
+    },
+    {
+      "image_id": "vlcsnap-2025-02-19-14h52m10s428",
+      "rel_path": "images/vlcsnap-2025-02-19-14h52m10s428.jpg",
+      "primary_classes": [],
+      "other_classes": [
+        "pothole"
+      ],
+      "primary_count": 0,
+      "other_count": 1
+    },
+    {
+      "image_id": "vlcsnap-2025-02-19-14h52m17s352",
+      "rel_path": "images/vlcsnap-2025-02-19-14h52m17s352.jpg",
+      "primary_classes": [
+        "pothole"
+      ],
+      "other_classes": [],
+      "primary_count": 1,
+      "other_count": 0
+    },
+    {
+      "image_id": "vlcsnap-2025-02-19-14h52m19s141",
+      "rel_path": "images/vlcsnap-2025-02-19-14h52m19s141.jpg",
+      "primary_classes": [
+        "pothole",
+        "road_crack"
+      ],
+      "other_classes": [],
+      "primary_count": 2,
+      "other_count": 0
+    },
+    {
+      "image_id": "vlcsnap-2025-02-19-14h52m20s419",
+      "rel_path": "images/vlcsnap-2025-02-19-14h52m20s419.jpg",
+      "primary_classes": [
+        "road_crack"
+      ],
+      "other_classes": [],
+      "primary_count": 1,
+      "other_count": 0
+    },
+    {
+      "image_id": "vlcsnap-2025-02-19-14h53m02s307",
+      "rel_path": "images/vlcsnap-2025-02-19-14h53m02s307.jpg",
+      "primary_classes": [],
+      "other_classes": [
+        "pothole"
+      ],
+      "primary_count": 0,
+      "other_count": 1
+    },
+    {
+      "image_id": "vlcsnap-2025-02-19-14h53m05s215",
+      "rel_path": "images/vlcsnap-2025-02-19-14h53m05s215.jpg",
+      "primary_classes": [
+        "road_crack"
+      ],
+      "other_classes": [],
+      "primary_count": 1,
+      "other_count": 0
+    },
+    {
+      "image_id": "vlcsnap-2025-02-19-14h56m49s906",
+      "rel_path": "images/vlcsnap-2025-02-19-14h56m49s906.jpg",
+      "primary_classes": [],
+      "other_classes": [
+        "pothole"
+      ],
+      "primary_count": 0,
+      "other_count": 1
+    },
+    {
+      "image_id": "vlcsnap-2025-02-19-14h56m50s870",
+      "rel_path": "images/vlcsnap-2025-02-19-14h56m50s870.jpg",
+      "primary_classes": [
+        "pothole"
+      ],
+      "other_classes": [],
+      "primary_count": 1,
+      "other_count": 0
+    },
+    {
+      "image_id": "vlcsnap-2025-02-19-14h56m56s152",
+      "rel_path": "images/vlcsnap-2025-02-19-14h56m56s152.jpg",
+      "primary_classes": [
+        "pothole"
+      ],
+      "other_classes": [],
+      "primary_count": 1,
+      "other_count": 0
+    },
+    {
+      "image_id": "vlcsnap-2025-02-19-14h57m01s838",
+      "rel_path": "images/vlcsnap-2025-02-19-14h57m01s838.jpg",
+      "primary_classes": [
+        "pothole"
+      ],
+      "other_classes": [],
+      "primary_count": 1,
+      "other_count": 0
+    },
+    {
+      "image_id": "vlcsnap-2025-02-19-14h57m26s963",
+      "rel_path": "images/vlcsnap-2025-02-19-14h57m26s963.jpg",
+      "primary_classes": [
+        "pothole"
+      ],
+      "other_classes": [],
+      "primary_count": 1,
+      "other_count": 0
+    },
+    {
+      "image_id": "vlcsnap-2025-02-19-14h57m37s456",
+      "rel_path": "images/vlcsnap-2025-02-19-14h57m37s456.jpg",
+      "primary_classes": [],
+      "other_classes": [
+        "pothole"
+      ],
+      "primary_count": 0,
+      "other_count": 1
+    },
+    {
+      "image_id": "vlcsnap-2025-02-19-14h59m07s946",
+      "rel_path": "images/vlcsnap-2025-02-19-14h59m07s946.jpg",
+      "primary_classes": [
+        "pothole"
+      ],
+      "other_classes": [],
+      "primary_count": 1,
+      "other_count": 0
+    },
+    {
+      "image_id": "vlcsnap-2025-02-19-14h59m33s317",
+      "rel_path": "images/vlcsnap-2025-02-19-14h59m33s317.jpg",
+      "primary_classes": [],
+      "other_classes": [
+        "pothole"
+      ],
+      "primary_count": 0,
+      "other_count": 1
+    },
+    {
+      "image_id": "vlcsnap-2025-02-19-14h59m39s791",
+      "rel_path": "images/vlcsnap-2025-02-19-14h59m39s791.jpg",
+      "primary_classes": [
+        "pothole"
+      ],
+      "other_classes": [],
+      "primary_count": 1,
+      "other_count": 0
+    },
+    {
+      "image_id": "vlcsnap-2025-02-19-16h21m33s637",
+      "rel_path": "images/vlcsnap-2025-02-19-16h21m33s637.jpg",
+      "primary_classes": [],
+      "other_classes": [
+        "pothole"
+      ],
+      "primary_count": 0,
+      "other_count": 1
+    },
+    {
+      "image_id": "vlcsnap-2025-02-19-16h21m43s745",
+      "rel_path": "images/vlcsnap-2025-02-19-16h21m43s745.jpg",
+      "primary_classes": [],
+      "other_classes": [
+        "pothole"
+      ],
+      "primary_count": 0,
+      "other_count": 1
+    },
+    {
+      "image_id": "vlcsnap-2025-02-19-16h21m46s026",
+      "rel_path": "images/vlcsnap-2025-02-19-16h21m46s026.jpg",
+      "primary_classes": [],
+      "other_classes": [
+        "pothole"
+      ],
+      "primary_count": 0,
+      "other_count": 1
+    },
+    {
+      "image_id": "vlcsnap-2025-02-19-16h21m48s307",
+      "rel_path": "images/vlcsnap-2025-02-19-16h21m48s307.jpg",
+      "primary_classes": [],
+      "other_classes": [
+        "pothole"
+      ],
+      "primary_count": 0,
+      "other_count": 1
+    },
+    {
+      "image_id": "vlcsnap-2025-02-19-16h21m55s303",
+      "rel_path": "images/vlcsnap-2025-02-19-16h21m55s303.jpg",
+      "primary_classes": [],
+      "other_classes": [
+        "pothole"
+      ],
+      "primary_count": 0,
+      "other_count": 1
+    },
+    {
+      "image_id": "vlcsnap-2025-02-19-16h21m57s822",
+      "rel_path": "images/vlcsnap-2025-02-19-16h21m57s822.jpg",
+      "primary_classes": [],
+      "other_classes": [
+        "pothole"
+      ],
+      "primary_count": 0,
+      "other_count": 1
+    },
+    {
+      "image_id": "vlcsnap-2025-02-19-16h22m29s339",
+      "rel_path": "images/vlcsnap-2025-02-19-16h22m29s339.jpg",
+      "primary_classes": [
+        "pothole"
+      ],
+      "other_classes": [],
+      "primary_count": 1,
+      "other_count": 0
+    },
+    {
+      "image_id": "vlcsnap-2025-02-19-16h23m27s315",
+      "rel_path": "images/vlcsnap-2025-02-19-16h23m27s315.jpg",
+      "primary_classes": [
+        "pothole"
+      ],
+      "other_classes": [],
+      "primary_count": 1,
+      "other_count": 0
+    },
+    {
+      "image_id": "vlcsnap-2025-02-19-16h24m11s229",
+      "rel_path": "images/vlcsnap-2025-02-19-16h24m11s229.jpg",
+      "primary_classes": [
+        "road_crack"
+      ],
+      "other_classes": [
+        "pothole"
+      ],
+      "primary_count": 1,
+      "other_count": 1
+    },
+    {
+      "image_id": "vlcsnap-2025-02-19-16h24m14s656",
+      "rel_path": "images/vlcsnap-2025-02-19-16h24m14s656.jpg",
+      "primary_classes": [],
+      "other_classes": [
+        "pothole"
+      ],
+      "primary_count": 0,
+      "other_count": 1
+    },
+    {
+      "image_id": "vlcsnap-2025-02-19-16h24m16s074",
+      "rel_path": "images/vlcsnap-2025-02-19-16h24m16s074.jpg",
+      "primary_classes": [
+        "pothole"
+      ],
+      "other_classes": [],
+      "primary_count": 1,
+      "other_count": 0
+    },
+    {
+      "image_id": "vlcsnap-2025-02-19-16h24m18s023",
+      "rel_path": "images/vlcsnap-2025-02-19-16h24m18s023.jpg",
+      "primary_classes": [
+        "pothole"
+      ],
+      "other_classes": [],
+      "primary_count": 1,
+      "other_count": 0
+    },
+    {
+      "image_id": "vlcsnap-2025-02-19-16h24m19s410",
+      "rel_path": "images/vlcsnap-2025-02-19-16h24m19s410.jpg",
+      "primary_classes": [
+        "pothole"
+      ],
+      "other_classes": [],
+      "primary_count": 1,
+      "other_count": 0
+    },
+    {
+      "image_id": "vlcsnap-2025-02-19-16h24m21s332",
+      "rel_path": "images/vlcsnap-2025-02-19-16h24m21s332.jpg",
+      "primary_classes": [
+        "pothole"
+      ],
+      "other_classes": [],
+      "primary_count": 1,
+      "other_count": 0
+    },
+    {
+      "image_id": "vlcsnap-2025-02-19-16h24m45s810",
+      "rel_path": "images/vlcsnap-2025-02-19-16h24m45s810.jpg",
+      "primary_classes": [
+        "road_crack"
+      ],
+      "other_classes": [],
+      "primary_count": 1,
+      "other_count": 0
+    },
+    {
+      "image_id": "vlcsnap-2025-02-19-17h16m03s525",
+      "rel_path": "images/vlcsnap-2025-02-19-17h16m03s525.jpg",
+      "primary_classes": [
+        "pothole"
+      ],
+      "other_classes": [],
+      "primary_count": 1,
+      "other_count": 0
+    },
+    {
+      "image_id": "vlcsnap_2025-03-16-15h13m58s251",
+      "rel_path": "images/vlcsnap_2025-03-16-15h13m58s251.jpg",
+      "primary_classes": [],
+      "other_classes": [
+        "pothole"
+      ],
+      "primary_count": 0,
+      "other_count": 1
+    },
+    {
+      "image_id": "vlcsnap_2025-03-16-15h14m11s414",
+      "rel_path": "images/vlcsnap_2025-03-16-15h14m11s414.jpg",
+      "primary_classes": [
+        "road_crack"
+      ],
+      "other_classes": [],
+      "primary_count": 1,
+      "other_count": 0
+    },
+    {
+      "image_id": "vlcsnap_2025-03-16-15h14m50s746",
+      "rel_path": "images/vlcsnap_2025-03-16-15h14m50s746.jpg",
+      "primary_classes": [],
+      "other_classes": [
+        "pothole"
+      ],
+      "primary_count": 0,
+      "other_count": 1
+    },
+    {
+      "image_id": "vlcsnap_2025-03-16-15h20m26s297",
+      "rel_path": "images/vlcsnap_2025-03-16-15h20m26s297.jpg",
+      "primary_classes": [],
+      "other_classes": [
+        "pothole"
+      ],
+      "primary_count": 0,
+      "other_count": 1
+    },
+    {
+      "image_id": "vlcsnap_2025-03-16-15h20m44s788",
+      "rel_path": "images/vlcsnap_2025-03-16-15h20m44s788.jpg",
+      "primary_classes": [],
+      "other_classes": [
+        "pothole"
+      ],
+      "primary_count": 0,
+      "other_count": 1
+    },
+    {
+      "image_id": "vlcsnap_2025-03-16-15h21m07s952",
+      "rel_path": "images/vlcsnap_2025-03-16-15h21m07s952.jpg",
+      "primary_classes": [],
+      "other_classes": [
+        "pothole"
+      ],
+      "primary_count": 0,
+      "other_count": 2
+    },
+    {
+      "image_id": "vlcsnap_2025-03-16-15h21m10s336",
+      "rel_path": "images/vlcsnap_2025-03-16-15h21m10s336.jpg",
+      "primary_classes": [
+        "road_crack"
+      ],
+      "other_classes": [
+        "pothole"
+      ],
+      "primary_count": 1,
+      "other_count": 1
+    },
+    {
+      "image_id": "vlcsnap_2025-03-16-15h21m17s354",
+      "rel_path": "images/vlcsnap_2025-03-16-15h21m17s354.jpg",
+      "primary_classes": [],
+      "other_classes": [
+        "pothole"
+      ],
+      "primary_count": 0,
+      "other_count": 1
+    },
+    {
+      "image_id": "vlcsnap_2025-03-16-15h22m01s049",
+      "rel_path": "images/vlcsnap_2025-03-16-15h22m01s049.jpg",
+      "primary_classes": [],
+      "other_classes": [
+        "road_crack"
+      ],
+      "primary_count": 0,
+      "other_count": 1
+    },
+    {
+      "image_id": "vlcsnap_2025-03-16-15h22m08s603",
+      "rel_path": "images/vlcsnap_2025-03-16-15h22m08s603.jpg",
+      "primary_classes": [],
+      "other_classes": [
+        "road_crack"
+      ],
+      "primary_count": 0,
+      "other_count": 1
+    },
+    {
+      "image_id": "vlcsnap_2025-03-16-15h22m11s370",
+      "rel_path": "images/vlcsnap_2025-03-16-15h22m11s370.jpg",
+      "primary_classes": [],
+      "other_classes": [
+        "road_crack"
+      ],
+      "primary_count": 0,
+      "other_count": 1
+    },
+    {
+      "image_id": "vlcsnap_2025-03-16-15h22m16s436",
+      "rel_path": "images/vlcsnap_2025-03-16-15h22m16s436.jpg",
+      "primary_classes": [],
+      "other_classes": [
+        "road_crack"
+      ],
+      "primary_count": 0,
+      "other_count": 1
+    },
+    {
+      "image_id": "vlcsnap_2025-03-16-15h22m31s634",
+      "rel_path": "images/vlcsnap_2025-03-16-15h22m31s634.jpg",
+      "primary_classes": [],
+      "other_classes": [
+        "pothole"
+      ],
+      "primary_count": 0,
+      "other_count": 1
+    },
+    {
+      "image_id": "vlcsnap_2025-03-16-15h22m39s725",
+      "rel_path": "images/vlcsnap_2025-03-16-15h22m39s725.jpg",
+      "primary_classes": [],
+      "other_classes": [
+        "pothole"
+      ],
+      "primary_count": 0,
+      "other_count": 1
+    },
+    {
+      "image_id": "vlcsnap_2025-03-16-15h22m56s835",
+      "rel_path": "images/vlcsnap_2025-03-16-15h22m56s835.jpg",
+      "primary_classes": [
+        "road_crack"
+      ],
+      "other_classes": [
+        "pothole"
+      ],
+      "primary_count": 1,
+      "other_count": 1
+    },
+    {
+      "image_id": "vlcsnap_2025-03-16-15h23m19s209",
+      "rel_path": "images/vlcsnap_2025-03-16-15h23m19s209.jpg",
+      "primary_classes": [],
+      "other_classes": [
+        "pothole"
+      ],
+      "primary_count": 0,
+      "other_count": 1
+    },
+    {
+      "image_id": "vlcsnap_2025-03-16-15h23m37s639",
+      "rel_path": "images/vlcsnap_2025-03-16-15h23m37s639.jpg",
+      "primary_classes": [],
+      "other_classes": [
+        "pothole"
+      ],
+      "primary_count": 0,
+      "other_count": 1
+    },
+    {
+      "image_id": "vlcsnap_2025-03-16-15h23m39s997",
+      "rel_path": "images/vlcsnap_2025-03-16-15h23m39s997.jpg",
+      "primary_classes": [],
+      "other_classes": [
+        "pothole"
+      ],
+      "primary_count": 0,
+      "other_count": 1
+    },
+    {
+      "image_id": "vlcsnap_2025-03-16-15h24m14s150",
+      "rel_path": "images/vlcsnap_2025-03-16-15h24m14s150.jpg",
+      "primary_classes": [
+        "pothole"
+      ],
+      "other_classes": [],
+      "primary_count": 1,
+      "other_count": 0
+    }
+  ]
+}

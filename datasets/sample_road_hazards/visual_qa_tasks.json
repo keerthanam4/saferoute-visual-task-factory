@@ -1,0 +1,630 @@
+{
+  "dataset_id": "sample_road_hazards",
+  "dataset_name": "SafeRoute Synthetic Road-Hazard Sample Fixture",
+  "is_synthetic_sample": true,
+  "split": "test",
+  "generated_at": "2026-12-05T05:00:18.368669+00:00",
+  "total_images": 6,
+  "total_tasks": 19,
+  "task_type_counts": {
+    "hazard_presence": 6,
+    "hazard_counting": 6,
+    "dominant_hazard_type": 6,
+    "spatial_quadrant": 1
+  },
+  "independence_guarantee": "All reference answers are computed deterministically from ground-truth bounding-box annotations in dataset_manifest.json, completely independent of any evaluated model.",
+  "tasks": [
+    {
+      "task_id": "loc_02_a__presence",
+      "image_id": "loc_02_a",
+      "rel_path": "images/loc_02_a.jpg",
+      "split": "test",
+      "task_type": "hazard_presence",
+      "question": "Does this street scene show any road-surface pothole or road crack hazard? Answer strictly with 'yes' or 'no'.",
+      "choices": [
+        "yes",
+        "no"
+      ],
+      "reference_answer": "yes",
+      "verification_rule": "exact_choice",
+      "ground_truth_evidence": {
+        "annotation_count": 1,
+        "classes_present": [
+          "road_crack"
+        ]
+      },
+      "conditions": {
+        "brightness_mean": 136.56,
+        "lighting": "daylight_normal",
+        "contrast_std": 25.34,
+        "contrast_level": "normal_contrast",
+        "blur_laplacian_var": 1645.22,
+        "blur_level": "sharp",
+        "resolution_bucket": "standard_res",
+        "occlusion": "unavailable",
+        "viewpoint": "unavailable",
+        "derivation_method": "pixel_statistics_v1"
+      }
+    },
+    {
+      "task_id": "loc_02_a__count_pothole",
+      "image_id": "loc_02_a",
+      "rel_path": "images/loc_02_a.jpg",
+      "split": "test",
+      "task_type": "hazard_counting",
+      "target_class": "pothole",
+      "question": "How many distinct pothole hazards are visible in this street image? Answer with a single non-negative integer (e.g., 0, 1, 2).",
+      "choices": null,
+      "reference_answer": "0",
+      "verification_rule": "integer_match",
+      "ground_truth_evidence": {
+        "target_class": "pothole",
+        "bboxes": []
+      },
+      "conditions": {
+        "brightness_mean": 136.56,
+        "lighting": "daylight_normal",
+        "contrast_std": 25.34,
+        "contrast_level": "normal_contrast",
+        "blur_laplacian_var": 1645.22,
+        "blur_level": "sharp",
+        "resolution_bucket": "standard_res",
+        "occlusion": "unavailable",
+        "viewpoint": "unavailable",
+        "derivation_method": "pixel_statistics_v1"
+      }
+    },
+    {
+      "task_id": "loc_02_a__dominant_type",
+      "image_id": "loc_02_a",
+      "rel_path": "images/loc_02_a.jpg",
+      "split": "test",
+      "task_type": "dominant_hazard_type",
+      "question": "Which road-surface hazard category occupies the largest area in this image? Choose strictly one of: pothole, road_crack, none.",
+      "choices": [
+        "pothole",
+        "road_crack",
+        "none"
+      ],
+      "reference_answer": "road_crack",
+      "verification_rule": "exact_choice",
+      "ground_truth_evidence": {
+        "area_px_by_class": {
+          "road_crack": 76000.0
+        }
+      },
+      "conditions": {
+        "brightness_mean": 136.56,
+        "lighting": "daylight_normal",
+        "contrast_std": 25.34,
+        "contrast_level": "normal_contrast",
+        "blur_laplacian_var": 1645.22,
+        "blur_level": "sharp",
+        "resolution_bucket": "standard_res",
+        "occlusion": "unavailable",
+        "viewpoint": "unavailable",
+        "derivation_method": "pixel_statistics_v1"
+      }
+    },
+    {
+      "task_id": "loc_02_b__presence",
+      "image_id": "loc_02_b",
+      "rel_path": "images/loc_02_b.jpg",
+      "split": "test",
+      "task_type": "hazard_presence",
+      "question": "Does this street scene show any road-surface pothole or road crack hazard? Answer strictly with 'yes' or 'no'.",
+      "choices": [
+        "yes",
+        "no"
+      ],
+      "reference_answer": "yes",
+      "verification_rule": "exact_choice",
+      "ground_truth_evidence": {
+        "annotation_count": 1,
+        "classes_present": [
+          "road_crack"
+        ]
+      },
+      "conditions": {
+        "brightness_mean": 136.11,
+        "lighting": "daylight_normal",
+        "contrast_std": 26.31,
+        "contrast_level": "normal_contrast",
+        "blur_laplacian_var": 1740.79,
+        "blur_level": "sharp",
+        "resolution_bucket": "standard_res",
+        "occlusion": "unavailable",
+        "viewpoint": "unavailable",
+        "derivation_method": "pixel_statistics_v1"
+      }
+    },
+    {
+      "task_id": "loc_02_b__count_pothole",
+      "image_id": "loc_02_b",
+      "rel_path": "images/loc_02_b.jpg",
+      "split": "test",
+      "task_type": "hazard_counting",
+      "target_class": "pothole",
+      "question": "How many distinct pothole hazards are visible in this street image? Answer with a single non-negative integer (e.g., 0, 1, 2).",
+      "choices": null,
+      "reference_answer": "0",
+      "verification_rule": "integer_match",
+      "ground_truth_evidence": {
+        "target_class": "pothole",
+        "bboxes": []
+      },
+      "conditions": {
+        "brightness_mean": 136.11,
+        "lighting": "daylight_normal",
+        "contrast_std": 26.31,
+        "contrast_level": "normal_contrast",
+        "blur_laplacian_var": 1740.79,
+        "blur_level": "sharp",
+        "resolution_bucket": "standard_res",
+        "occlusion": "unavailable",
+        "viewpoint": "unavailable",
+        "derivation_method": "pixel_statistics_v1"
+      }
+    },
+    {
+      "task_id": "loc_02_b__dominant_type",
+      "image_id": "loc_02_b",
+      "rel_path": "images/loc_02_b.jpg",
+      "split": "test",
+      "task_type": "dominant_hazard_type",
+      "question": "Which road-surface hazard category occupies the largest area in this image? Choose strictly one of: pothole, road_crack, none.",
+      "choices": [
+        "pothole",
+        "road_crack",
+        "none"
+      ],
+      "reference_answer": "road_crack",
+      "verification_rule": "exact_choice",
+      "ground_truth_evidence": {
+        "area_px_by_class": {
+          "road_crack": 85500.0
+        }
+      },
+      "conditions": {
+        "brightness_mean": 136.11,
+        "lighting": "daylight_normal",
+        "contrast_std": 26.31,
+        "contrast_level": "normal_contrast",
+        "blur_laplacian_var": 1740.79,
+        "blur_level": "sharp",
+        "resolution_bucket": "standard_res",
+        "occlusion": "unavailable",
+        "viewpoint": "unavailable",
+        "derivation_method": "pixel_statistics_v1"
+      }
+    },
+    {
+      "task_id": "loc_03_a__presence",
+      "image_id": "loc_03_a",
+      "rel_path": "images/loc_03_a.jpg",
+      "split": "test",
+      "task_type": "hazard_presence",
+      "question": "Does this street scene show any road-surface pothole or road crack hazard? Answer strictly with 'yes' or 'no'.",
+      "choices": [
+        "yes",
+        "no"
+      ],
+      "reference_answer": "yes",
+      "verification_rule": "exact_choice",
+      "ground_truth_evidence": {
+        "annotation_count": 2,
+        "classes_present": [
+          "pothole",
+          "road_crack"
+        ]
+      },
+      "conditions": {
+        "brightness_mean": 135.05,
+        "lighting": "daylight_normal",
+        "contrast_std": 28.47,
+        "contrast_level": "normal_contrast",
+        "blur_laplacian_var": 1311.05,
+        "blur_level": "sharp",
+        "resolution_bucket": "standard_res",
+        "occlusion": "unavailable",
+        "viewpoint": "unavailable",
+        "derivation_method": "pixel_statistics_v1"
+      }
+    },
+    {
+      "task_id": "loc_03_a__count_pothole",
+      "image_id": "loc_03_a",
+      "rel_path": "images/loc_03_a.jpg",
+      "split": "test",
+      "task_type": "hazard_counting",
+      "target_class": "pothole",
+      "question": "How many distinct pothole hazards are visible in this street image? Answer with a single non-negative integer (e.g., 0, 1, 2).",
+      "choices": null,
+      "reference_answer": "1",
+      "verification_rule": "integer_match",
+      "ground_truth_evidence": {
+        "target_class": "pothole",
+        "bboxes": [
+          [
+            160.0,
+            270.0,
+            290.0,
+            350.0
+          ]
+        ]
+      },
+      "conditions": {
+        "brightness_mean": 135.05,
+        "lighting": "daylight_normal",
+        "contrast_std": 28.47,
+        "contrast_level": "normal_contrast",
+        "blur_laplacian_var": 1311.05,
+        "blur_level": "sharp",
+        "resolution_bucket": "standard_res",
+        "occlusion": "unavailable",
+        "viewpoint": "unavailable",
+        "derivation_method": "pixel_statistics_v1"
+      }
+    },
+    {
+      "task_id": "loc_03_a__dominant_type",
+      "image_id": "loc_03_a",
+      "rel_path": "images/loc_03_a.jpg",
+      "split": "test",
+      "task_type": "dominant_hazard_type",
+      "question": "Which road-surface hazard category occupies the largest area in this image? Choose strictly one of: pothole, road_crack, none.",
+      "choices": [
+        "pothole",
+        "road_crack",
+        "none"
+      ],
+      "reference_answer": "road_crack",
+      "verification_rule": "exact_choice",
+      "ground_truth_evidence": {
+        "area_px_by_class": {
+          "pothole": 10400.0,
+          "road_crack": 37400.0
+        }
+      },
+      "conditions": {
+        "brightness_mean": 135.05,
+        "lighting": "daylight_normal",
+        "contrast_std": 28.47,
+        "contrast_level": "normal_contrast",
+        "blur_laplacian_var": 1311.05,
+        "blur_level": "sharp",
+        "resolution_bucket": "standard_res",
+        "occlusion": "unavailable",
+        "viewpoint": "unavailable",
+        "derivation_method": "pixel_statistics_v1"
+      }
+    },
+    {
+      "task_id": "loc_03_a__quadrant",
+      "image_id": "loc_03_a",
+      "rel_path": "images/loc_03_a.jpg",
+      "split": "test",
+      "task_type": "spatial_quadrant",
+      "question": "In which quadrant of the image is the center of the largest road crack located? Choose strictly one of: top-left, top-right, bottom-left, bottom-right.",
+      "choices": [
+        "top-left",
+        "top-right",
+        "bottom-left",
+        "bottom-right"
+      ],
+      "reference_answer": "bottom-right",
+      "verification_rule": "exact_choice",
+      "ground_truth_evidence": {
+        "largest_class": "road_crack",
+        "bbox_xyxy": [
+          360.0,
+          250.0,
+          580.0,
+          420.0
+        ],
+        "image_size": [
+          640,
+          480
+        ]
+      },
+      "conditions": {
+        "brightness_mean": 135.05,
+        "lighting": "daylight_normal",
+        "contrast_std": 28.47,
+        "contrast_level": "normal_contrast",
+        "blur_laplacian_var": 1311.05,
+        "blur_level": "sharp",
+        "resolution_bucket": "standard_res",
+        "occlusion": "unavailable",
+        "viewpoint": "unavailable",
+        "derivation_method": "pixel_statistics_v1"
+      }
+    },
+    {
+      "task_id": "loc_03_b__presence",
+      "image_id": "loc_03_b",
+      "rel_path": "images/loc_03_b.jpg",
+      "split": "test",
+      "task_type": "hazard_presence",
+      "question": "Does this street scene show any road-surface pothole or road crack hazard? Answer strictly with 'yes' or 'no'.",
+      "choices": [
+        "yes",
+        "no"
+      ],
+      "reference_answer": "no",
+      "verification_rule": "exact_choice",
+      "ground_truth_evidence": {
+        "annotation_count": 0,
+        "classes_present": []
+      },
+      "conditions": {
+        "brightness_mean": 140.75,
+        "lighting": "daylight_normal",
+        "contrast_std": 12.29,
+        "contrast_level": "normal_contrast",
+        "blur_laplacian_var": 701.16,
+        "blur_level": "sharp",
+        "resolution_bucket": "standard_res",
+        "occlusion": "unavailable",
+        "viewpoint": "unavailable",
+        "derivation_method": "pixel_statistics_v1"
+      }
+    },
+    {
+      "task_id": "loc_03_b__count_pothole",
+      "image_id": "loc_03_b",
+      "rel_path": "images/loc_03_b.jpg",
+      "split": "test",
+      "task_type": "hazard_counting",
+      "target_class": "pothole",
+      "question": "How many distinct pothole hazards are visible in this street image? Answer with a single non-negative integer (e.g., 0, 1, 2).",
+      "choices": null,
+      "reference_answer": "0",
+      "verification_rule": "integer_match",
+      "ground_truth_evidence": {
+        "target_class": "pothole",
+        "bboxes": []
+      },
+      "conditions": {
+        "brightness_mean": 140.75,
+        "lighting": "daylight_normal",
+        "contrast_std": 12.29,
+        "contrast_level": "normal_contrast",
+        "blur_laplacian_var": 701.16,
+        "blur_level": "sharp",
+        "resolution_bucket": "standard_res",
+        "occlusion": "unavailable",
+        "viewpoint": "unavailable",
+        "derivation_method": "pixel_statistics_v1"
+      }
+    },
+    {
+      "task_id": "loc_03_b__dominant_type",
+      "image_id": "loc_03_b",
+      "rel_path": "images/loc_03_b.jpg",
+      "split": "test",
+      "task_type": "dominant_hazard_type",
+      "question": "Which road-surface hazard category occupies the largest area in this image? Choose strictly one of: pothole, road_crack, none.",
+      "choices": [
+        "pothole",
+        "road_crack",
+        "none"
+      ],
+      "reference_answer": "none",
+      "verification_rule": "exact_choice",
+      "ground_truth_evidence": {
+        "area_px_by_class": {}
+      },
+      "conditions": {
+        "brightness_mean": 140.75,
+        "lighting": "daylight_normal",
+        "contrast_std": 12.29,
+        "contrast_level": "normal_contrast",
+        "blur_laplacian_var": 701.16,
+        "blur_level": "sharp",
+        "resolution_bucket": "standard_res",
+        "occlusion": "unavailable",
+        "viewpoint": "unavailable",
+        "derivation_method": "pixel_statistics_v1"
+      }
+    },
+    {
+      "task_id": "loc_08_a__presence",
+      "image_id": "loc_08_a",
+      "rel_path": "images/loc_08_a.jpg",
+      "split": "test",
+      "task_type": "hazard_presence",
+      "question": "Does this street scene show any road-surface pothole or road crack hazard? Answer strictly with 'yes' or 'no'.",
+      "choices": [
+        "yes",
+        "no"
+      ],
+      "reference_answer": "yes",
+      "verification_rule": "exact_choice",
+      "ground_truth_evidence": {
+        "annotation_count": 1,
+        "classes_present": [
+          "pothole"
+        ]
+      },
+      "conditions": {
+        "brightness_mean": 140.2,
+        "lighting": "daylight_normal",
+        "contrast_std": 14.61,
+        "contrast_level": "normal_contrast",
+        "blur_laplacian_var": 708.5,
+        "blur_level": "sharp",
+        "resolution_bucket": "standard_res",
+        "occlusion": "unavailable",
+        "viewpoint": "unavailable",
+        "derivation_method": "pixel_statistics_v1"
+      }
+    },
+    {
+      "task_id": "loc_08_a__count_pothole",
+      "image_id": "loc_08_a",
+      "rel_path": "images/loc_08_a.jpg",
+      "split": "test",
+      "task_type": "hazard_counting",
+      "target_class": "pothole",
+      "question": "How many distinct pothole hazards are visible in this street image? Answer with a single non-negative integer (e.g., 0, 1, 2).",
+      "choices": null,
+      "reference_answer": "1",
+      "verification_rule": "integer_match",
+      "ground_truth_evidence": {
+        "target_class": "pothole",
+        "bboxes": [
+          [
+            280.0,
+            295.0,
+            325.0,
+            330.0
+          ]
+        ]
+      },
+      "conditions": {
+        "brightness_mean": 140.2,
+        "lighting": "daylight_normal",
+        "contrast_std": 14.61,
+        "contrast_level": "normal_contrast",
+        "blur_laplacian_var": 708.5,
+        "blur_level": "sharp",
+        "resolution_bucket": "standard_res",
+        "occlusion": "unavailable",
+        "viewpoint": "unavailable",
+        "derivation_method": "pixel_statistics_v1"
+      }
+    },
+    {
+      "task_id": "loc_08_a__dominant_type",
+      "image_id": "loc_08_a",
+      "rel_path": "images/loc_08_a.jpg",
+      "split": "test",
+      "task_type": "dominant_hazard_type",
+      "question": "Which road-surface hazard category occupies the largest area in this image? Choose strictly one of: pothole, road_crack, none.",
+      "choices": [
+        "pothole",
+        "road_crack",
+        "none"
+      ],
+      "reference_answer": "pothole",
+      "verification_rule": "exact_choice",
+      "ground_truth_evidence": {
+        "area_px_by_class": {
+          "pothole": 1575.0
+        }
+      },
+      "conditions": {
+        "brightness_mean": 140.2,
+        "lighting": "daylight_normal",
+        "contrast_std": 14.61,
+        "contrast_level": "normal_contrast",
+        "blur_laplacian_var": 708.5,
+        "blur_level": "sharp",
+        "resolution_bucket": "standard_res",
+        "occlusion": "unavailable",
+        "viewpoint": "unavailable",
+        "derivation_method": "pixel_statistics_v1"
+      }
+    },
+    {
+      "task_id": "loc_08_b__presence",
+      "image_id": "loc_08_b",
+      "rel_path": "images/loc_08_b.jpg",
+      "split": "test",
+      "task_type": "hazard_presence",
+      "question": "Does this street scene show any road-surface pothole or road crack hazard? Answer strictly with 'yes' or 'no'.",
+      "choices": [
+        "yes",
+        "no"
+      ],
+      "reference_answer": "yes",
+      "verification_rule": "exact_choice",
+      "ground_truth_evidence": {
+        "annotation_count": 1,
+        "classes_present": [
+          "pothole"
+        ]
+      },
+      "conditions": {
+        "brightness_mean": 129.79,
+        "lighting": "daylight_normal",
+        "contrast_std": 37.15,
+        "contrast_level": "normal_contrast",
+        "blur_laplacian_var": 689.92,
+        "blur_level": "sharp",
+        "resolution_bucket": "standard_res",
+        "occlusion": "unavailable",
+        "viewpoint": "unavailable",
+        "derivation_method": "pixel_statistics_v1"
+      }
+    },
+    {
+      "task_id": "loc_08_b__count_pothole",
+      "image_id": "loc_08_b",
+      "rel_path": "images/loc_08_b.jpg",
+      "split": "test",
+      "task_type": "hazard_counting",
+      "target_class": "pothole",
+      "question": "How many distinct pothole hazards are visible in this street image? Answer with a single non-negative integer (e.g., 0, 1, 2).",
+      "choices": null,
+      "reference_answer": "1",
+      "verification_rule": "integer_match",
+      "ground_truth_evidence": {
+        "target_class": "pothole",
+        "bboxes": [
+          [
+            190.0,
+            250.0,
+            420.0,
+            410.0
+          ]
+        ]
+      },
+      "conditions": {
+        "brightness_mean": 129.79,
+        "lighting": "daylight_normal",
+        "contrast_std": 37.15,
+        "contrast_level": "normal_contrast",
+        "blur_laplacian_var": 689.92,
+        "blur_level": "sharp",
+        "resolution_bucket": "standard_res",
+        "occlusion": "unavailable",
+        "viewpoint": "unavailable",
+        "derivation_method": "pixel_statistics_v1"
+      }
+    },
+    {
+      "task_id": "loc_08_b__dominant_type",
+      "image_id": "loc_08_b",
+      "rel_path": "images/loc_08_b.jpg",
+      "split": "test",
+      "task_type": "dominant_hazard_type",
+      "question": "Which road-surface hazard category occupies the largest area in this image? Choose strictly one of: pothole, road_crack, none.",
+      "choices": [
+        "pothole",
+        "road_crack",
+        "none"
+      ],
+      "reference_answer": "pothole",
+      "verification_rule": "exact_choice",
+      "ground_truth_evidence": {
+        "area_px_by_class": {
+          "pothole": 36800.0
+        }
+      },
+      "conditions": {
+        "brightness_mean": 129.79,
+        "lighting": "daylight_normal",
+        "contrast_std": 37.15,
+        "contrast_level": "normal_contrast",
+        "blur_laplacian_var": 689.92,
+        "blur_level": "sharp",
+        "resolution_bucket": "standard_res",
+        "occlusion": "unavailable",
+        "viewpoint": "unavailable",
+        "derivation_method": "pixel_statistics_v1"
+      }
+    }
+  ]
+}

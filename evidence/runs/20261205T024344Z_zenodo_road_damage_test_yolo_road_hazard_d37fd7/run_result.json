@@ -1,0 +1,81 @@
+{
+  "run_id": "20261205T024344Z_zenodo_road_damage_test_yolo_road_hazard_d37fd7",
+  "created_at": "2026-12-05T02:43:44.451682+00:00",
+  "status": "unavailable",
+  "unavailable_reason": "No trained road-hazard YOLO weights configured (set YOLO_WEIGHTS or pass --weights).",
+  "setup_instructions": "1) Install optional YOLO dependencies: pip install -r backend/requirements-yolo.txt. 2) Train or supply a compatible road-damage .pt checkpoint (classes such as pothole, D00, D10, D20, D40). 3) Set YOLO_WEIGHTS=/path/to/road_hazard.pt or pass --weights in the evaluation CLI.",
+  "split": "test",
+  "iou_threshold": 0.5,
+  "confidence_threshold": 0.25,
+  "collapse_cracks": false,
+  "dataset": {
+    "dataset_id": "zenodo_road_damage",
+    "name": "Road Damage Dataset (Rome/Sacrofano, Zenodo)",
+    "version": "1.0.0",
+    "license": "CC-BY-4.0",
+    "is_synthetic_sample": false,
+    "classes": [
+      "pothole",
+      "road_crack"
+    ],
+    "image_count_in_split": 302
+  },
+  "model": {
+    "model_id": "yolo_road_hazard",
+    "name": "YOLOv8 Road-Hazard Detector",
+    "version": "unavailable",
+    "model_type": "trained_object_detector",
+    "is_trained_model": true,
+    "available": false,
+    "unavailable_reason": "No trained road-hazard YOLO weights configured (set YOLO_WEIGHTS or pass --weights).",
+    "weights_path": null,
+    "weights_checksum_sha256": null,
+    "device": "cpu",
+    "input_size": 640,
+    "confidence_threshold": 0.25,
+    "supported_classes": [
+      "alligator_crack",
+      "longitudinal_crack",
+      "pothole",
+      "road_crack",
+      "transverse_crack"
+    ],
+    "class_mapping": {
+      "D00": "longitudinal_crack",
+      "D10": "transverse_crack",
+      "D20": "alligator_crack",
+      "D40": "pothole",
+      "pothole": "pothole",
+      "crack": "road_crack",
+      "road_crack": "road_crack"
+    },
+    "limitations": [
+      "Requires domain-trained weights on annotated road-surface damage datasets (e.g., RDD2022); general COCO weights are not accepted.",
+      "CPU inference latency increases with larger input sizes or deeper backbones."
+    ],
+    "setup_instructions": "1) Install optional YOLO dependencies: pip install -r backend/requirements-yolo.txt. 2) Train or supply a compatible road-damage .pt checkpoint (classes such as pothole, D00, D10, D20, D40). 3) Set YOLO_WEIGHTS=/path/to/road_hazard.pt or pass --weights in the evaluation CLI."
+  },
+  "hardware": {
+    "os": "Windows-11-10.0.26200-SP0",
+    "machine": "AMD64",
+    "processor": "Intel64 Family 6 Model 186 Stepping 3, GenuineIntel",
+    "cpu_count": 12,
+    "python_version": "3.12.0",
+    "cuda_available": false,
+    "cuda_device": null
+  },
+  "runtime": {
+    "total_inference_ms": null,
+    "avg_inference_ms_per_image": null,
+    "throughput_img_per_sec": null
+  },
+  "metrics": null,
+  "condition_analysis": null,
+  "failures": null,
+  "visualizations": [],
+  "output_locations": {
+    "run_dir": "C:\\Users\\mkeer\\OneDrive\\Desktop\\saferoute\\evidence\\runs\\20261205T024344Z_zenodo_road_damage_test_yolo_road_hazard_d37fd7",
+    "run_json": "C:\\Users\\mkeer\\OneDrive\\Desktop\\saferoute\\evidence\\runs\\20261205T024344Z_zenodo_road_damage_test_yolo_road_hazard_d37fd7\\run_result.json",
+    "metrics_csv": "C:\\Users\\mkeer\\OneDrive\\Desktop\\saferoute\\evidence\\runs\\20261205T024344Z_zenodo_road_damage_test_yolo_road_hazard_d37fd7\\metrics_summary.csv"
+  }
+}

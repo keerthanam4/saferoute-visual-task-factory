@@ -1,0 +1,4 @@
+run_id,model_id,dataset_id,split,scope,gt_count,tp,fp,fn,precision,recall,f1_score,mean_iou,ap_at_0_5,ap_at_0_5_0_95,avg_ms_per_image,throughput_fps
+20261205T045644Z_sample_road_hazards_test_opencv_heuristic_bb9e7c,opencv_heuristic,sample_road_hazards,test,OVERALL,6,3,2,3,0.6,0.5,0.5455,0.7696,0.5,0.2917,12.521,79.87
+20261205T045644Z_sample_road_hazards_test_opencv_heuristic_bb9e7c,opencv_heuristic,sample_road_hazards,test,pothole,3,3,0,0,1.0,1.0,1.0,0.7696,1.0,0.5834,12.521,79.87
+20261205T045644Z_sample_road_hazards_test_opencv_heuristic_bb9e7c,opencv_heuristic,sample_road_hazards,test,road_crack,3,0,2,3,0.0,0.0,0.0,,0.0,0.0,12.521,79.87

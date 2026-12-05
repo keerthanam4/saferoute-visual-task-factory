@@ -1,0 +1,609 @@
+{
+  "run_id": "20261205T045644Z_sample_road_hazards_test_opencv_heuristic_bb9e7c",
+  "created_at": "2026-12-05T04:56:44.585171+00:00",
+  "status": "completed",
+  "split": "test",
+  "iou_threshold": 0.5,
+  "confidence_threshold": 0.35,
+  "collapse_cracks": false,
+  "dataset": {
+    "dataset_id": "sample_road_hazards",
+    "name": "SafeRoute Synthetic Road-Hazard Sample Fixture",
+    "version": "1.0.0-sample",
+    "license": "MIT (Repository Synthetic Sample Fixture)",
+    "is_synthetic_sample": true,
+    "classes": [
+      "pothole",
+      "road_crack"
+    ],
+    "image_count_in_split": 6
+  },
+  "model": {
+    "model_id": "opencv_heuristic",
+    "name": "OpenCV Classical Heuristic Baseline",
+    "version": "1.0.0-baseline",
+    "model_type": "classical_cv_baseline",
+    "is_trained_model": false,
+    "available": true,
+    "unavailable_reason": null,
+    "weights_path": null,
+    "weights_checksum_sha256": null,
+    "device": "cpu",
+    "input_size": 480,
+    "confidence_threshold": 0.35,
+    "supported_classes": [
+      "pothole",
+      "road_crack"
+    ],
+    "class_mapping": {
+      "pothole": "pothole",
+      "broken_footpath": "road_crack"
+    },
+    "limitations": [
+      "Classical computer vision heuristic only; not a trained neural network or learned detector.",
+      "Pothole rule uses 12th-percentile dark blob circularity/contrast in lower 70% of frame; shadows, oil stains, and dark puddles cause false positives.",
+      "Crack rule uses global Canny + Hough line density and emits a fixed full-lower-frame box [0, 0.3*h, w, h] rather than localized crack bounding boxes.",
+      "Cannot distinguish crack subtypes (longitudinal, transverse, alligator) or non-surface hazards (open drains, streetlights, obstructions).",
+      "Confidence values are heuristic scores, not calibrated probabilities."
+    ],
+    "setup_instructions": null
+  },
+  "hardware": {
+    "os": "Windows-11-10.0.26200-SP0",
+    "machine": "AMD64",
+    "processor": "Intel64 Family 6 Model 186 Stepping 3, GenuineIntel",
+    "cpu_count": 12,
+    "python_version": "3.12.0",
+    "cuda_available": false,
+    "cuda_device": null
+  },
+  "runtime": {
+    "total_inference_ms": 75.125,
+    "avg_inference_ms_per_image": 12.521,
+    "throughput_img_per_sec": 79.87
+  },
+  "metrics": {
+    "iou_threshold": 0.5,
+    "confidence_threshold": 0.35,
+    "image_count": 6,
+    "total_ground_truth": 6,
+    "total_tp": 3,
+    "false_positive_count": 2,
+    "false_negative_count": 3,
+    "precision": 0.6,
+    "recall": 0.5,
+    "f1_score": 0.5455,
+    "mean_iou": 0.7696,
+    "mAP@0.5": 0.5,
+    "mAP@0.5:0.95": 0.2917,
+    "avg_inference_ms_per_image": 12.521,
+    "throughput_img_per_sec": 79.87,
+    "per_class": {
+      "pothole": {
+        "ground_truth_count": 3,
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "mean_iou": 0.7696,
+        "ap@0.5": 1.0,
+        "ap@0.5:0.95": 0.5834
+      },
+      "road_crack": {
+        "ground_truth_count": 3,
+        "tp": 0,
+        "fp": 2,
+        "fn": 3,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1_score": 0.0,
+        "mean_iou": null,
+        "ap@0.5": 0.0,
+        "ap@0.5:0.95": 0.0
+      }
+    },
+    "confusion_matrix": {
+      "row_labels": [
+        "pothole",
+        "road_crack",
+        "background"
+      ],
+      "col_labels": [
+        "pothole",
+        "road_crack",
+        "missed_fn"
+      ],
+      "matrix": {
+        "pothole": {
+          "pothole": 3,
+          "road_crack": 0,
+          "missed_fn": 0
+        },
+        "road_crack": {
+          "pothole": 0,
+          "road_crack": 0,
+          "missed_fn": 3
+        },
+        "background": {
+          "pothole": 0,
+          "road_crack": 2,
+          "missed_fn": 0
+        }
+      }
+    },
+    "matching_protocol": "Greedy 1-to-1 class-aware IoU matching at IoU >= 0.5 and confidence >= 0.35. Predictions are sorted by descending confidence; each ground-truth box can match at most one prediction so duplicate detections on the same object count as false positives."
+  },
+  "condition_analysis": {
+    "stratified_metrics": {
+      "lighting": {
+        "status": "evaluated",
+        "buckets": {
+          "daylight_normal": {
+            "status": "evaluated",
+            "image_count": 6,
+            "ground_truth_count": 6,
+            "tp": 3,
+            "fp": 2,
+            "fn": 3,
+            "precision": 0.6,
+            "recall": 0.5,
+            "f1_score": 0.5455,
+            "mAP@0.5": 0.5
+          }
+        }
+      },
+      "blur": {
+        "status": "evaluated",
+        "buckets": {
+          "sharp": {
+            "status": "evaluated",
+            "image_count": 6,
+            "ground_truth_count": 6,
+            "tp": 3,
+            "fp": 2,
+            "fn": 3,
+            "precision": 0.6,
+            "recall": 0.5,
+            "f1_score": 0.5455,
+            "mAP@0.5": 0.5
+          }
+        }
+      },
+      "contrast": {
+        "status": "evaluated",
+        "buckets": {
+          "normal_contrast": {
+            "status": "evaluated",
+            "image_count": 6,
+            "ground_truth_count": 6,
+            "tp": 3,
+            "fp": 2,
+            "fn": 3,
+            "precision": 0.6,
+            "recall": 0.5,
+            "f1_score": 0.5455,
+            "mAP@0.5": 0.5
+          }
+        }
+      },
+      "resolution": {
+        "status": "evaluated",
+        "buckets": {
+          "standard_res": {
+            "status": "evaluated",
+            "image_count": 6,
+            "ground_truth_count": 6,
+            "tp": 3,
+            "fp": 2,
+            "fn": 3,
+            "precision": 0.6,
+            "recall": 0.5,
+            "f1_score": 0.5455,
+            "mAP@0.5": 0.5
+          }
+        }
+      },
+      "occlusion": {
+        "status": "unavailable",
+        "buckets": {}
+      },
+      "viewpoint": {
+        "status": "unavailable",
+        "buckets": {}
+      },
+      "hazard_size": {
+        "status": "evaluated",
+        "buckets": {
+          "small": {
+            "gt": 0,
+            "detected_tp": 0,
+            "missed_fn": 0,
+            "recall": null
+          },
+          "medium": {
+            "gt": 1,
+            "detected_tp": 1,
+            "missed_fn": 0,
+            "recall": 1.0
+          },
+          "large": {
+            "gt": 5,
+            "detected_tp": 2,
+            "missed_fn": 3,
+            "recall": 0.4
+          }
+        }
+      }
+    },
+    "incomplete_analyses": [
+      {
+        "condition": "occlusion",
+        "status": "incomplete",
+        "reason": "No 'occlusion' labels exist in the dataset metadata or annotations. Documented method: annotate 'occlusion' per image or object in dataset_manifest.json (or Pascal VOC <occluded> tags) before re-running."
+      },
+      {
+        "condition": "viewpoint",
+        "status": "incomplete",
+        "reason": "No 'viewpoint' labels exist in the dataset metadata or annotations. Documented method: annotate 'viewpoint' per image or object in dataset_manifest.json (or Pascal VOC <occluded> tags) before re-running."
+      }
+    ]
+  },
+  "failures": {
+    "correct_detections": [
+      {
+        "image_id": "loc_08_a",
+        "rel_path": "images/loc_08_a.jpg",
+        "conditions": {
+          "brightness_mean": 140.2,
+          "lighting": "daylight_normal",
+          "contrast_std": 14.61,
+          "contrast_level": "normal_contrast",
+          "blur_laplacian_var": 708.5,
+          "blur_level": "sharp",
+          "resolution_bucket": "standard_res",
+          "occlusion": "unavailable",
+          "viewpoint": "unavailable",
+          "derivation_method": "pixel_statistics_v1"
+        },
+        "matched_count": 1,
+        "best_iou": 0.525
+      },
+      {
+        "image_id": "loc_08_b",
+        "rel_path": "images/loc_08_b.jpg",
+        "conditions": {
+          "brightness_mean": 129.79,
+          "lighting": "daylight_normal",
+          "contrast_std": 37.15,
+          "contrast_level": "normal_contrast",
+          "blur_laplacian_var": 689.92,
+          "blur_level": "sharp",
+          "resolution_bucket": "standard_res",
+          "occlusion": "unavailable",
+          "viewpoint": "unavailable",
+          "derivation_method": "pixel_statistics_v1"
+        },
+        "matched_count": 1,
+        "best_iou": 0.9211
+      }
+    ],
+    "false_positives": [
+      {
+        "image_id": "loc_02_a",
+        "rel_path": "images/loc_02_a.jpg",
+        "conditions": {
+          "brightness_mean": 136.56,
+          "lighting": "daylight_normal",
+          "contrast_std": 25.34,
+          "contrast_level": "normal_contrast",
+          "blur_laplacian_var": 1645.22,
+          "blur_level": "sharp",
+          "resolution_bucket": "standard_res",
+          "occlusion": "unavailable",
+          "viewpoint": "unavailable",
+          "derivation_method": "pixel_statistics_v1"
+        },
+        "count": 1,
+        "items": [
+          {
+            "pred": {
+              "class_name": "road_crack",
+              "raw_label": "broken_footpath",
+              "confidence": 0.44,
+              "bbox_xyxy": [
+                0.0,
+                108.0,
+                480.0,
+                360.0
+              ],
+              "area_ratio": 0.285,
+              "severity_estimate": 2
+            },
+            "reason": "background_fp",
+            "max_same_class_iou": 0.281,
+            "other_class_iou": 0.0
+          }
+        ]
+      },
+      {
+        "image_id": "loc_02_b",
+        "rel_path": "images/loc_02_b.jpg",
+        "conditions": {
+          "brightness_mean": 136.11,
+          "lighting": "daylight_normal",
+          "contrast_std": 26.31,
+          "contrast_level": "normal_contrast",
+          "blur_laplacian_var": 1740.79,
+          "blur_level": "sharp",
+          "resolution_bucket": "standard_res",
+          "occlusion": "unavailable",
+          "viewpoint": "unavailable",
+          "derivation_method": "pixel_statistics_v1"
+        },
+        "count": 1,
+        "items": [
+          {
+            "pred": {
+              "class_name": "road_crack",
+              "raw_label": "broken_footpath",
+              "confidence": 0.46,
+              "bbox_xyxy": [
+                0.0,
+                108.0,
+                480.0,
+                360.0
+              ],
+              "area_ratio": 0.316,
+              "severity_estimate": 2
+            },
+            "reason": "background_fp",
+            "max_same_class_iou": 0.2623,
+            "other_class_iou": 0.0
+          }
+        ]
+      }
+    ],
+    "false_negatives": [
+      {
+        "image_id": "loc_02_a",
+        "rel_path": "images/loc_02_a.jpg",
+        "conditions": {
+          "brightness_mean": 136.56,
+          "lighting": "daylight_normal",
+          "contrast_std": 25.34,
+          "contrast_level": "normal_contrast",
+          "blur_laplacian_var": 1645.22,
+          "blur_level": "sharp",
+          "resolution_bucket": "standard_res",
+          "occlusion": "unavailable",
+          "viewpoint": "unavailable",
+          "derivation_method": "pixel_statistics_v1"
+        },
+        "count": 1,
+        "items": [
+          {
+            "gt": {
+              "class_name": "road_crack",
+              "bbox_xyxy": [
+                120.0,
+                240.0,
+                520.0,
+                430.0
+              ],
+              "raw_class": "road_crack",
+              "area_px": 76000.0,
+              "size_bucket": "large",
+              "occluded": null,
+              "viewpoint": null
+            },
+            "gt_index": 0
+          }
+        ]
+      },
+      {
+        "image_id": "loc_02_b",
+        "rel_path": "images/loc_02_b.jpg",
+        "conditions": {
+          "brightness_mean": 136.11,
+          "lighting": "daylight_normal",
+          "contrast_std": 26.31,
+          "contrast_level": "normal_contrast",
+          "blur_laplacian_var": 1740.79,
+          "blur_level": "sharp",
+          "resolution_bucket": "standard_res",
+          "occlusion": "unavailable",
+          "viewpoint": "unavailable",
+          "derivation_method": "pixel_statistics_v1"
+        },
+        "count": 1,
+        "items": [
+          {
+            "gt": {
+              "class_name": "road_crack",
+              "bbox_xyxy": [
+                90.0,
+                250.0,
+                540.0,
+                440.0
+              ],
+              "raw_class": "road_crack",
+              "area_px": 85500.0,
+              "size_bucket": "large",
+              "occluded": null,
+              "viewpoint": null
+            },
+            "gt_index": 0
+          }
+        ]
+      },
+      {
+        "image_id": "loc_03_a",
+        "rel_path": "images/loc_03_a.jpg",
+        "conditions": {
+          "brightness_mean": 135.05,
+          "lighting": "daylight_normal",
+          "contrast_std": 28.47,
+          "contrast_level": "normal_contrast",
+          "blur_laplacian_var": 1311.05,
+          "blur_level": "sharp",
+          "resolution_bucket": "standard_res",
+          "occlusion": "unavailable",
+          "viewpoint": "unavailable",
+          "derivation_method": "pixel_statistics_v1"
+        },
+        "count": 1,
+        "items": [
+          {
+            "gt": {
+              "class_name": "road_crack",
+              "bbox_xyxy": [
+                360.0,
+                250.0,
+                580.0,
+                420.0
+              ],
+              "raw_class": "road_crack",
+              "area_px": 37400.0,
+              "size_bucket": "large",
+              "occluded": null,
+              "viewpoint": null
+            },
+            "gt_index": 1
+          }
+        ]
+      }
+    ],
+    "incorrect_class_predictions": [],
+    "low_confidence_predictions": [
+      {
+        "image_id": "loc_02_a",
+        "rel_path": "images/loc_02_a.jpg",
+        "conditions": {
+          "brightness_mean": 136.56,
+          "lighting": "daylight_normal",
+          "contrast_std": 25.34,
+          "contrast_level": "normal_contrast",
+          "blur_laplacian_var": 1645.22,
+          "blur_level": "sharp",
+          "resolution_bucket": "standard_res",
+          "occlusion": "unavailable",
+          "viewpoint": "unavailable",
+          "derivation_method": "pixel_statistics_v1"
+        },
+        "items": [
+          {
+            "class_name": "road_crack",
+            "raw_label": "broken_footpath",
+            "confidence": 0.44,
+            "bbox_xyxy": [
+              0.0,
+              108.0,
+              480.0,
+              360.0
+            ],
+            "area_ratio": 0.285,
+            "severity_estimate": 2
+          }
+        ]
+      },
+      {
+        "image_id": "loc_02_b",
+        "rel_path": "images/loc_02_b.jpg",
+        "conditions": {
+          "brightness_mean": 136.11,
+          "lighting": "daylight_normal",
+          "contrast_std": 26.31,
+          "contrast_level": "normal_contrast",
+          "blur_laplacian_var": 1740.79,
+          "blur_level": "sharp",
+          "resolution_bucket": "standard_res",
+          "occlusion": "unavailable",
+          "viewpoint": "unavailable",
+          "derivation_method": "pixel_statistics_v1"
+        },
+        "items": [
+          {
+            "class_name": "road_crack",
+            "raw_label": "broken_footpath",
+            "confidence": 0.46,
+            "bbox_xyxy": [
+              0.0,
+              108.0,
+              480.0,
+              360.0
+            ],
+            "area_ratio": 0.316,
+            "severity_estimate": 2
+          }
+        ]
+      }
+    ],
+    "model_disagreements": []
+  },
+  "visualizations": [
+    {
+      "category": "false_positives",
+      "image_id": "loc_02_a",
+      "file_name": "false_positives__loc_02_a.jpg",
+      "rel_url": "/api/eval/runs/20261205T045644Z_sample_road_hazards_test_opencv_heuristic_bb9e7c/visualizations/false_positives__loc_02_a.jpg"
+    },
+    {
+      "category": "false_positives",
+      "image_id": "loc_02_b",
+      "file_name": "false_positives__loc_02_b.jpg",
+      "rel_url": "/api/eval/runs/20261205T045644Z_sample_road_hazards_test_opencv_heuristic_bb9e7c/visualizations/false_positives__loc_02_b.jpg"
+    },
+    {
+      "category": "false_negatives",
+      "image_id": "loc_02_a",
+      "file_name": "false_negatives__loc_02_a.jpg",
+      "rel_url": "/api/eval/runs/20261205T045644Z_sample_road_hazards_test_opencv_heuristic_bb9e7c/visualizations/false_negatives__loc_02_a.jpg"
+    },
+    {
+      "category": "false_negatives",
+      "image_id": "loc_02_b",
+      "file_name": "false_negatives__loc_02_b.jpg",
+      "rel_url": "/api/eval/runs/20261205T045644Z_sample_road_hazards_test_opencv_heuristic_bb9e7c/visualizations/false_negatives__loc_02_b.jpg"
+    },
+    {
+      "category": "false_negatives",
+      "image_id": "loc_03_a",
+      "file_name": "false_negatives__loc_03_a.jpg",
+      "rel_url": "/api/eval/runs/20261205T045644Z_sample_road_hazards_test_opencv_heuristic_bb9e7c/visualizations/false_negatives__loc_03_a.jpg"
+    },
+    {
+      "category": "low_confidence_predictions",
+      "image_id": "loc_02_a",
+      "file_name": "low_confidence_predictions__loc_02_a.jpg",
+      "rel_url": "/api/eval/runs/20261205T045644Z_sample_road_hazards_test_opencv_heuristic_bb9e7c/visualizations/low_confidence_predictions__loc_02_a.jpg"
+    },
+    {
+      "category": "low_confidence_predictions",
+      "image_id": "loc_02_b",
+      "file_name": "low_confidence_predictions__loc_02_b.jpg",
+      "rel_url": "/api/eval/runs/20261205T045644Z_sample_road_hazards_test_opencv_heuristic_bb9e7c/visualizations/low_confidence_predictions__loc_02_b.jpg"
+    },
+    {
+      "category": "correct_detections",
+      "image_id": "loc_08_a",
+      "file_name": "correct_detections__loc_08_a.jpg",
+      "rel_url": "/api/eval/runs/20261205T045644Z_sample_road_hazards_test_opencv_heuristic_bb9e7c/visualizations/correct_detections__loc_08_a.jpg"
+    },
+    {
+      "category": "correct_detections",
+      "image_id": "loc_08_b",
+      "file_name": "correct_detections__loc_08_b.jpg",
+      "rel_url": "/api/eval/runs/20261205T045644Z_sample_road_hazards_test_opencv_heuristic_bb9e7c/visualizations/correct_detections__loc_08_b.jpg"
+    }
+  ],
+  "output_locations": {
+    "run_dir": "C:\\Users\\mkeer\\OneDrive\\Desktop\\saferoute\\evidence\\runs\\20261205T045644Z_sample_road_hazards_test_opencv_heuristic_bb9e7c",
+    "run_json": "C:\\Users\\mkeer\\OneDrive\\Desktop\\saferoute\\evidence\\runs\\20261205T045644Z_sample_road_hazards_test_opencv_heuristic_bb9e7c\\run_result.json",
+    "metrics_csv": "C:\\Users\\mkeer\\OneDrive\\Desktop\\saferoute\\evidence\\runs\\20261205T045644Z_sample_road_hazards_test_opencv_heuristic_bb9e7c\\metrics_summary.csv",
+    "predictions_json": "C:\\Users\\mkeer\\OneDrive\\Desktop\\saferoute\\evidence\\runs\\20261205T045644Z_sample_road_hazards_test_opencv_heuristic_bb9e7c\\predictions.json",
+    "failure_report_md": "C:\\Users\\mkeer\\OneDrive\\Desktop\\saferoute\\evidence\\runs\\20261205T045644Z_sample_road_hazards_test_opencv_heuristic_bb9e7c\\failure_analysis.md",
+    "visualizations_dir": "C:\\Users\\mkeer\\OneDrive\\Desktop\\saferoute\\evidence\\runs\\20261205T045644Z_sample_road_hazards_test_opencv_heuristic_bb9e7c\\visualizations"
+  }
+}

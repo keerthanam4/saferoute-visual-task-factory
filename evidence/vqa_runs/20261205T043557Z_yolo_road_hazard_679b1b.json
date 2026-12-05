@@ -1,0 +1,663 @@
+{
+  "run_id": "20261205T043557Z_yolo_road_hazard_679b1b",
+  "created_at": "2026-12-05T04:36:18.423703+00:00",
+  "status": "completed",
+  "evaluator": {
+    "evaluator_id": "yolo_road_hazard",
+    "name": "YOLOv8 Road-Hazard Detector (VQA Adapter)",
+    "kind": "trained_object_detector",
+    "available": true,
+    "unavailable_reason": null
+  },
+  "dataset_id": "zenodo_road_damage",
+  "is_synthetic_sample": false,
+  "split": "test",
+  "total_tasks": 1088,
+  "correct_count": 404,
+  "accuracy": 0.3713,
+  "total_inference_ms": 18196.45,
+  "avg_ms_per_task": 16.72,
+  "per_task_type": {
+    "hazard_presence": {
+      "count": 302,
+      "correct": 96,
+      "accuracy": 0.3179
+    },
+    "hazard_counting": {
+      "count": 302,
+      "correct": 192,
+      "accuracy": 0.6358
+    },
+    "dominant_hazard_type": {
+      "count": 298,
+      "correct": 86,
+      "accuracy": 0.2886
+    },
+    "spatial_quadrant": {
+      "count": 186,
+      "correct": 30,
+      "accuracy": 0.1613
+    }
+  },
+  "per_lighting": {
+    "daylight_normal": {
+      "count": 1052,
+      "correct": 385,
+      "accuracy": 0.366
+    },
+    "low_light": {
+      "count": 36,
+      "correct": 19,
+      "accuracy": 0.5278
+    }
+  },
+  "failures": [
+    {
+      "task_id": "20250223_104730__presence",
+      "image_id": "20250223_104730",
+      "task_type": "hazard_presence",
+      "question": "Does this street scene show any road-surface pothole or road crack hazard? Answer strictly with 'yes' or 'no'.",
+      "reference_answer": "yes",
+      "raw_response": "no",
+      "extracted_answer": "no",
+      "correct": false,
+      "lighting": "daylight_normal"
+    },
+    {
+      "task_id": "20250223_104730__count_pothole",
+      "image_id": "20250223_104730",
+      "task_type": "hazard_counting",
+      "question": "How many distinct pothole hazards are visible in this street image? Answer with a single non-negative integer (e.g., 0, 1, 2).",
+      "reference_answer": "4",
+      "raw_response": "0",
+      "extracted_answer": "0",
+      "correct": false,
+      "lighting": "daylight_normal"
+    },
+    {
+      "task_id": "20250223_104730__dominant_type",
+      "image_id": "20250223_104730",
+      "task_type": "dominant_hazard_type",
+      "question": "Which road-surface hazard category occupies the largest area in this image? Choose strictly one of: pothole, road_crack, none.",
+      "reference_answer": "pothole",
+      "raw_response": "none",
+      "extracted_answer": "none",
+      "correct": false,
+      "lighting": "daylight_normal"
+    },
+    {
+      "task_id": "20250223_104743__presence",
+      "image_id": "20250223_104743",
+      "task_type": "hazard_presence",
+      "question": "Does this street scene show any road-surface pothole or road crack hazard? Answer strictly with 'yes' or 'no'.",
+      "reference_answer": "yes",
+      "raw_response": "no",
+      "extracted_answer": "no",
+      "correct": false,
+      "lighting": "daylight_normal"
+    },
+    {
+      "task_id": "20250223_104743__count_pothole",
+      "image_id": "20250223_104743",
+      "task_type": "hazard_counting",
+      "question": "How many distinct pothole hazards are visible in this street image? Answer with a single non-negative integer (e.g., 0, 1, 2).",
+      "reference_answer": "3",
+      "raw_response": "0",
+      "extracted_answer": "0",
+      "correct": false,
+      "lighting": "daylight_normal"
+    },
+    {
+      "task_id": "20250223_104743__dominant_type",
+      "image_id": "20250223_104743",
+      "task_type": "dominant_hazard_type",
+      "question": "Which road-surface hazard category occupies the largest area in this image? Choose strictly one of: pothole, road_crack, none.",
+      "reference_answer": "pothole",
+      "raw_response": "none",
+      "extracted_answer": "none",
+      "correct": false,
+      "lighting": "daylight_normal"
+    },
+    {
+      "task_id": "20250223_104750__presence",
+      "image_id": "20250223_104750",
+      "task_type": "hazard_presence",
+      "question": "Does this street scene show any road-surface pothole or road crack hazard? Answer strictly with 'yes' or 'no'.",
+      "reference_answer": "yes",
+      "raw_response": "no",
+      "extracted_answer": "no",
+      "correct": false,
+      "lighting": "daylight_normal"
+    },
+    {
+      "task_id": "20250223_104750__count_pothole",
+      "image_id": "20250223_104750",
+      "task_type": "hazard_counting",
+      "question": "How many distinct pothole hazards are visible in this street image? Answer with a single non-negative integer (e.g., 0, 1, 2).",
+      "reference_answer": "3",
+      "raw_response": "0",
+      "extracted_answer": "0",
+      "correct": false,
+      "lighting": "daylight_normal"
+    },
+    {
+      "task_id": "20250223_104750__dominant_type",
+      "image_id": "20250223_104750",
+      "task_type": "dominant_hazard_type",
+      "question": "Which road-surface hazard category occupies the largest area in this image? Choose strictly one of: pothole, road_crack, none.",
+      "reference_answer": "pothole",
+      "raw_response": "none",
+      "extracted_answer": "none",
+      "correct": false,
+      "lighting": "daylight_normal"
+    },
+    {
+      "task_id": "20250223_104750__quadrant",
+      "image_id": "20250223_104750",
+      "task_type": "spatial_quadrant",
+      "question": "In which quadrant of the image is the center of the largest pothole located? Choose strictly one of: top-left, top-right, bottom-left, bottom-right.",
+      "reference_answer": "bottom-right",
+      "raw_response": "none",
+      "extracted_answer": "none",
+      "correct": false,
+      "lighting": "daylight_normal"
+    },
+    {
+      "task_id": "vlcsnap-00060__presence",
+      "image_id": "vlcsnap-00060",
+      "task_type": "hazard_presence",
+      "question": "Does this street scene show any road-surface pothole or road crack hazard? Answer strictly with 'yes' or 'no'.",
+      "reference_answer": "yes",
+      "raw_response": "no",
+      "extracted_answer": "no",
+      "correct": false,
+      "lighting": "daylight_normal"
+    },
+    {
+      "task_id": "vlcsnap-00060__dominant_type",
+      "image_id": "vlcsnap-00060",
+      "task_type": "dominant_hazard_type",
+      "question": "Which road-surface hazard category occupies the largest area in this image? Choose strictly one of: pothole, road_crack, none.",
+      "reference_answer": "road_crack",
+      "raw_response": "none",
+      "extracted_answer": "none",
+      "correct": false,
+      "lighting": "daylight_normal"
+    },
+    {
+      "task_id": "vlcsnap-00060__quadrant",
+      "image_id": "vlcsnap-00060",
+      "task_type": "spatial_quadrant",
+      "question": "In which quadrant of the image is the center of the largest road crack located? Choose strictly one of: top-left, top-right, bottom-left, bottom-right.",
+      "reference_answer": "bottom-left",
+      "raw_response": "none",
+      "extracted_answer": "none",
+      "correct": false,
+      "lighting": "daylight_normal"
+    },
+    {
+      "task_id": "vlcsnap-00061__presence",
+      "image_id": "vlcsnap-00061",
+      "task_type": "hazard_presence",
+      "question": "Does this street scene show any road-surface pothole or road crack hazard? Answer strictly with 'yes' or 'no'.",
+      "reference_answer": "yes",
+      "raw_response": "no",
+      "extracted_answer": "no",
+      "correct": false,
+      "lighting": "daylight_normal"
+    },
+    {
+      "task_id": "vlcsnap-00061__dominant_type",
+      "image_id": "vlcsnap-00061",
+      "task_type": "dominant_hazard_type",
+      "question": "Which road-surface hazard category occupies the largest area in this image? Choose strictly one of: pothole, road_crack, none.",
+      "reference_answer": "road_crack",
+      "raw_response": "none",
+      "extracted_answer": "none",
+      "correct": false,
+      "lighting": "daylight_normal"
+    },
+    {
+      "task_id": "vlcsnap-00061__quadrant",
+      "image_id": "vlcsnap-00061",
+      "task_type": "spatial_quadrant",
+      "question": "In which quadrant of the image is the center of the largest road crack located? Choose strictly one of: top-left, top-right, bottom-left, bottom-right.",
+      "reference_answer": "bottom-right",
+      "raw_response": "none",
+      "extracted_answer": "none",
+      "correct": false,
+      "lighting": "daylight_normal"
+    },
+    {
+      "task_id": "vlcsnap-00062__presence",
+      "image_id": "vlcsnap-00062",
+      "task_type": "hazard_presence",
+      "question": "Does this street scene show any road-surface pothole or road crack hazard? Answer strictly with 'yes' or 'no'.",
+      "reference_answer": "yes",
+      "raw_response": "no",
+      "extracted_answer": "no",
+      "correct": false,
+      "lighting": "daylight_normal"
+    },
+    {
+      "task_id": "vlcsnap-00062__count_pothole",
+      "image_id": "vlcsnap-00062",
+      "task_type": "hazard_counting",
+      "question": "How many distinct pothole hazards are visible in this street image? Answer with a single non-negative integer (e.g., 0, 1, 2).",
+      "reference_answer": "3",
+      "raw_response": "0",
+      "extracted_answer": "0",
+      "correct": false,
+      "lighting": "daylight_normal"
+    },
+    {
+      "task_id": "vlcsnap-00062__dominant_type",
+      "image_id": "vlcsnap-00062",
+      "task_type": "dominant_hazard_type",
+      "question": "Which road-surface hazard category occupies the largest area in this image? Choose strictly one of: pothole, road_crack, none.",
+      "reference_answer": "road_crack",
+      "raw_response": "none",
+      "extracted_answer": "none",
+      "correct": false,
+      "lighting": "daylight_normal"
+    },
+    {
+      "task_id": "vlcsnap-00062__quadrant",
+      "image_id": "vlcsnap-00062",
+      "task_type": "spatial_quadrant",
+      "question": "In which quadrant of the image is the center of the largest road crack located? Choose strictly one of: top-left, top-right, bottom-left, bottom-right.",
+      "reference_answer": "bottom-right",
+      "raw_response": "none",
+      "extracted_answer": "none",
+      "correct": false,
+      "lighting": "daylight_normal"
+    },
+    {
+      "task_id": "vlcsnap-00063__presence",
+      "image_id": "vlcsnap-00063",
+      "task_type": "hazard_presence",
+      "question": "Does this street scene show any road-surface pothole or road crack hazard? Answer strictly with 'yes' or 'no'.",
+      "reference_answer": "yes",
+      "raw_response": "no",
+      "extracted_answer": "no",
+      "correct": false,
+      "lighting": "daylight_normal"
+    },
+    {
+      "task_id": "vlcsnap-00063__count_pothole",
+      "image_id": "vlcsnap-00063",
+      "task_type": "hazard_counting",
+      "question": "How many distinct pothole hazards are visible in this street image? Answer with a single non-negative integer (e.g., 0, 1, 2).",
+      "reference_answer": "2",
+      "raw_response": "0",
+      "extracted_answer": "0",
+      "correct": false,
+      "lighting": "daylight_normal"
+    },
+    {
+      "task_id": "vlcsnap-00063__dominant_type",
+      "image_id": "vlcsnap-00063",
+      "task_type": "dominant_hazard_type",
+      "question": "Which road-surface hazard category occupies the largest area in this image? Choose strictly one of: pothole, road_crack, none.",
+      "reference_answer": "road_crack",
+      "raw_response": "none",
+      "extracted_answer": "none",
+      "correct": false,
+      "lighting": "daylight_normal"
+    },
+    {
+      "task_id": "vlcsnap-00063__quadrant",
+      "image_id": "vlcsnap-00063",
+      "task_type": "spatial_quadrant",
+      "question": "In which quadrant of the image is the center of the largest road crack located? Choose strictly one of: top-left, top-right, bottom-left, bottom-right.",
+      "reference_answer": "bottom-left",
+      "raw_response": "none",
+      "extracted_answer": "none",
+      "correct": false,
+      "lighting": "daylight_normal"
+    },
+    {
+      "task_id": "vlcsnap-00065__count_pothole",
+      "image_id": "vlcsnap-00065",
+      "task_type": "hazard_counting",
+      "question": "How many distinct pothole hazards are visible in this street image? Answer with a single non-negative integer (e.g., 0, 1, 2).",
+      "reference_answer": "0",
+      "raw_response": "1",
+      "extracted_answer": "1",
+      "correct": false,
+      "lighting": "daylight_normal"
+    }
+  ],
+  "sample_results": [
+    {
+      "task_id": "20250223_104730__presence",
+      "image_id": "20250223_104730",
+      "task_type": "hazard_presence",
+      "question": "Does this street scene show any road-surface pothole or road crack hazard? Answer strictly with 'yes' or 'no'.",
+      "reference_answer": "yes",
+      "raw_response": "no",
+      "extracted_answer": "no",
+      "correct": false,
+      "lighting": "daylight_normal"
+    },
+    {
+      "task_id": "20250223_104730__count_pothole",
+      "image_id": "20250223_104730",
+      "task_type": "hazard_counting",
+      "question": "How many distinct pothole hazards are visible in this street image? Answer with a single non-negative integer (e.g., 0, 1, 2).",
+      "reference_answer": "4",
+      "raw_response": "0",
+      "extracted_answer": "0",
+      "correct": false,
+      "lighting": "daylight_normal"
+    },
+    {
+      "task_id": "20250223_104730__dominant_type",
+      "image_id": "20250223_104730",
+      "task_type": "dominant_hazard_type",
+      "question": "Which road-surface hazard category occupies the largest area in this image? Choose strictly one of: pothole, road_crack, none.",
+      "reference_answer": "pothole",
+      "raw_response": "none",
+      "extracted_answer": "none",
+      "correct": false,
+      "lighting": "daylight_normal"
+    },
+    {
+      "task_id": "20250223_104743__presence",
+      "image_id": "20250223_104743",
+      "task_type": "hazard_presence",
+      "question": "Does this street scene show any road-surface pothole or road crack hazard? Answer strictly with 'yes' or 'no'.",
+      "reference_answer": "yes",
+      "raw_response": "no",
+      "extracted_answer": "no",
+      "correct": false,
+      "lighting": "daylight_normal"
+    },
+    {
+      "task_id": "20250223_104743__count_pothole",
+      "image_id": "20250223_104743",
+      "task_type": "hazard_counting",
+      "question": "How many distinct pothole hazards are visible in this street image? Answer with a single non-negative integer (e.g., 0, 1, 2).",
+      "reference_answer": "3",
+      "raw_response": "0",
+      "extracted_answer": "0",
+      "correct": false,
+      "lighting": "daylight_normal"
+    },
+    {
+      "task_id": "20250223_104743__dominant_type",
+      "image_id": "20250223_104743",
+      "task_type": "dominant_hazard_type",
+      "question": "Which road-surface hazard category occupies the largest area in this image? Choose strictly one of: pothole, road_crack, none.",
+      "reference_answer": "pothole",
+      "raw_response": "none",
+      "extracted_answer": "none",
+      "correct": false,
+      "lighting": "daylight_normal"
+    },
+    {
+      "task_id": "20250223_104750__presence",
+      "image_id": "20250223_104750",
+      "task_type": "hazard_presence",
+      "question": "Does this street scene show any road-surface pothole or road crack hazard? Answer strictly with 'yes' or 'no'.",
+      "reference_answer": "yes",
+      "raw_response": "no",
+      "extracted_answer": "no",
+      "correct": false,
+      "lighting": "daylight_normal"
+    },
+    {
+      "task_id": "20250223_104750__count_pothole",
+      "image_id": "20250223_104750",
+      "task_type": "hazard_counting",
+      "question": "How many distinct pothole hazards are visible in this street image? Answer with a single non-negative integer (e.g., 0, 1, 2).",
+      "reference_answer": "3",
+      "raw_response": "0",
+      "extracted_answer": "0",
+      "correct": false,
+      "lighting": "daylight_normal"
+    },
+    {
+      "task_id": "20250223_104750__dominant_type",
+      "image_id": "20250223_104750",
+      "task_type": "dominant_hazard_type",
+      "question": "Which road-surface hazard category occupies the largest area in this image? Choose strictly one of: pothole, road_crack, none.",
+      "reference_answer": "pothole",
+      "raw_response": "none",
+      "extracted_answer": "none",
+      "correct": false,
+      "lighting": "daylight_normal"
+    },
+    {
+      "task_id": "20250223_104750__quadrant",
+      "image_id": "20250223_104750",
+      "task_type": "spatial_quadrant",
+      "question": "In which quadrant of the image is the center of the largest pothole located? Choose strictly one of: top-left, top-right, bottom-left, bottom-right.",
+      "reference_answer": "bottom-right",
+      "raw_response": "none",
+      "extracted_answer": "none",
+      "correct": false,
+      "lighting": "daylight_normal"
+    },
+    {
+      "task_id": "vlcsnap-00060__presence",
+      "image_id": "vlcsnap-00060",
+      "task_type": "hazard_presence",
+      "question": "Does this street scene show any road-surface pothole or road crack hazard? Answer strictly with 'yes' or 'no'.",
+      "reference_answer": "yes",
+      "raw_response": "no",
+      "extracted_answer": "no",
+      "correct": false,
+      "lighting": "daylight_normal"
+    },
+    {
+      "task_id": "vlcsnap-00060__count_pothole",
+      "image_id": "vlcsnap-00060",
+      "task_type": "hazard_counting",
+      "question": "How many distinct pothole hazards are visible in this street image? Answer with a single non-negative integer (e.g., 0, 1, 2).",
+      "reference_answer": "0",
+      "raw_response": "0",
+      "extracted_answer": "0",
+      "correct": true,
+      "lighting": "daylight_normal"
+    },
+    {
+      "task_id": "vlcsnap-00060__dominant_type",
+      "image_id": "vlcsnap-00060",
+      "task_type": "dominant_hazard_type",
+      "question": "Which road-surface hazard category occupies the largest area in this image? Choose strictly one of: pothole, road_crack, none.",
+      "reference_answer": "road_crack",
+      "raw_response": "none",
+      "extracted_answer": "none",
+      "correct": false,
+      "lighting": "daylight_normal"
+    },
+    {
+      "task_id": "vlcsnap-00060__quadrant",
+      "image_id": "vlcsnap-00060",
+      "task_type": "spatial_quadrant",
+      "question": "In which quadrant of the image is the center of the largest road crack located? Choose strictly one of: top-left, top-right, bottom-left, bottom-right.",
+      "reference_answer": "bottom-left",
+      "raw_response": "none",
+      "extracted_answer": "none",
+      "correct": false,
+      "lighting": "daylight_normal"
+    },
+    {
+      "task_id": "vlcsnap-00061__presence",
+      "image_id": "vlcsnap-00061",
+      "task_type": "hazard_presence",
+      "question": "Does this street scene show any road-surface pothole or road crack hazard? Answer strictly with 'yes' or 'no'.",
+      "reference_answer": "yes",
+      "raw_response": "no",
+      "extracted_answer": "no",
+      "correct": false,
+      "lighting": "daylight_normal"
+    },
+    {
+      "task_id": "vlcsnap-00061__count_pothole",
+      "image_id": "vlcsnap-00061",
+      "task_type": "hazard_counting",
+      "question": "How many distinct pothole hazards are visible in this street image? Answer with a single non-negative integer (e.g., 0, 1, 2).",
+      "reference_answer": "0",
+      "raw_response": "0",
+      "extracted_answer": "0",
+      "correct": true,
+      "lighting": "daylight_normal"
+    },
+    {
+      "task_id": "vlcsnap-00061__dominant_type",
+      "image_id": "vlcsnap-00061",
+      "task_type": "dominant_hazard_type",
+      "question": "Which road-surface hazard category occupies the largest area in this image? Choose strictly one of: pothole, road_crack, none.",
+      "reference_answer": "road_crack",
+      "raw_response": "none",
+      "extracted_answer": "none",
+      "correct": false,
+      "lighting": "daylight_normal"
+    },
+    {
+      "task_id": "vlcsnap-00061__quadrant",
+      "image_id": "vlcsnap-00061",
+      "task_type": "spatial_quadrant",
+      "question": "In which quadrant of the image is the center of the largest road crack located? Choose strictly one of: top-left, top-right, bottom-left, bottom-right.",
+      "reference_answer": "bottom-right",
+      "raw_response": "none",
+      "extracted_answer": "none",
+      "correct": false,
+      "lighting": "daylight_normal"
+    },
+    {
+      "task_id": "vlcsnap-00062__presence",
+      "image_id": "vlcsnap-00062",
+      "task_type": "hazard_presence",
+      "question": "Does this street scene show any road-surface pothole or road crack hazard? Answer strictly with 'yes' or 'no'.",
+      "reference_answer": "yes",
+      "raw_response": "no",
+      "extracted_answer": "no",
+      "correct": false,
+      "lighting": "daylight_normal"
+    },
+    {
+      "task_id": "vlcsnap-00062__count_pothole",
+      "image_id": "vlcsnap-00062",
+      "task_type": "hazard_counting",
+      "question": "How many distinct pothole hazards are visible in this street image? Answer with a single non-negative integer (e.g., 0, 1, 2).",
+      "reference_answer": "3",
+      "raw_response": "0",
+      "extracted_answer": "0",
+      "correct": false,
+      "lighting": "daylight_normal"
+    },
+    {
+      "task_id": "vlcsnap-00062__dominant_type",
+      "image_id": "vlcsnap-00062",
+      "task_type": "dominant_hazard_type",
+      "question": "Which road-surface hazard category occupies the largest area in this image? Choose strictly one of: pothole, road_crack, none.",
+      "reference_answer": "road_crack",
+      "raw_response": "none",
+      "extracted_answer": "none",
+      "correct": false,
+      "lighting": "daylight_normal"
+    },
+    {
+      "task_id": "vlcsnap-00062__quadrant",
+      "image_id": "vlcsnap-00062",
+      "task_type": "spatial_quadrant",
+      "question": "In which quadrant of the image is the center of the largest road crack located? Choose strictly one of: top-left, top-right, bottom-left, bottom-right.",
+      "reference_answer": "bottom-right",
+      "raw_response": "none",
+      "extracted_answer": "none",
+      "correct": false,
+      "lighting": "daylight_normal"
+    },
+    {
+      "task_id": "vlcsnap-00063__presence",
+      "image_id": "vlcsnap-00063",
+      "task_type": "hazard_presence",
+      "question": "Does this street scene show any road-surface pothole or road crack hazard? Answer strictly with 'yes' or 'no'.",
+      "reference_answer": "yes",
+      "raw_response": "no",
+      "extracted_answer": "no",
+      "correct": false,
+      "lighting": "daylight_normal"
+    },
+    {
+      "task_id": "vlcsnap-00063__count_pothole",
+      "image_id": "vlcsnap-00063",
+      "task_type": "hazard_counting",
+      "question": "How many distinct pothole hazards are visible in this street image? Answer with a single non-negative integer (e.g., 0, 1, 2).",
+      "reference_answer": "2",
+      "raw_response": "0",
+      "extracted_answer": "0",
+      "correct": false,
+      "lighting": "daylight_normal"
+    },
+    {
+      "task_id": "vlcsnap-00063__dominant_type",
+      "image_id": "vlcsnap-00063",
+      "task_type": "dominant_hazard_type",
+      "question": "Which road-surface hazard category occupies the largest area in this image? Choose strictly one of: pothole, road_crack, none.",
+      "reference_answer": "road_crack",
+      "raw_response": "none",
+      "extracted_answer": "none",
+      "correct": false,
+      "lighting": "daylight_normal"
+    },
+    {
+      "task_id": "vlcsnap-00063__quadrant",
+      "image_id": "vlcsnap-00063",
+      "task_type": "spatial_quadrant",
+      "question": "In which quadrant of the image is the center of the largest road crack located? Choose strictly one of: top-left, top-right, bottom-left, bottom-right.",
+      "reference_answer": "bottom-left",
+      "raw_response": "none",
+      "extracted_answer": "none",
+      "correct": false,
+      "lighting": "daylight_normal"
+    },
+    {
+      "task_id": "vlcsnap-00064__presence",
+      "image_id": "vlcsnap-00064",
+      "task_type": "hazard_presence",
+      "question": "Does this street scene show any road-surface pothole or road crack hazard? Answer strictly with 'yes' or 'no'.",
+      "reference_answer": "yes",
+      "raw_response": "yes",
+      "extracted_answer": "yes",
+      "correct": true,
+      "lighting": "daylight_normal"
+    },
+    {
+      "task_id": "vlcsnap-00064__count_pothole",
+      "image_id": "vlcsnap-00064",
+      "task_type": "hazard_counting",
+      "question": "How many distinct pothole hazards are visible in this street image? Answer with a single non-negative integer (e.g., 0, 1, 2).",
+      "reference_answer": "0",
+      "raw_response": "0",
+      "extracted_answer": "0",
+      "correct": true,
+      "lighting": "daylight_normal"
+    },
+    {
+      "task_id": "vlcsnap-00064__dominant_type",
+      "image_id": "vlcsnap-00064",
+      "task_type": "dominant_hazard_type",
+      "question": "Which road-surface hazard category occupies the largest area in this image? Choose strictly one of: pothole, road_crack, none.",
+      "reference_answer": "road_crack",
+      "raw_response": "road_crack",
+      "extracted_answer": "road_crack",
+      "correct": true,
+      "lighting": "daylight_normal"
+    },
+    {
+      "task_id": "vlcsnap-00064__quadrant",
+      "image_id": "vlcsnap-00064",
+      "task_type": "spatial_quadrant",
+      "question": "In which quadrant of the image is the center of the largest road crack located? Choose strictly one of: top-left, top-right, bottom-left, bottom-right.",
+      "reference_answer": "bottom-right",
+      "raw_response": "bottom-right",
+      "extracted_answer": "bottom-right",
+      "correct": true,
+      "lighting": "daylight_normal"
+    }
+  ]
+}

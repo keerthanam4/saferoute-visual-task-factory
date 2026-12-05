@@ -1,0 +1,4 @@
+run_id,model_id,dataset_id,split,scope,gt_count,tp,fp,fn,precision,recall,f1_score,mean_iou,ap_at_0_5,ap_at_0_5_0_95,avg_ms_per_image,throughput_fps
+20261205T040804Z_zenodo_road_damage_test_yolo_road_hazard_e49d3d,yolo_road_hazard,zenodo_road_damage,test,OVERALL,447,37,24,409,0.6066,0.083,0.146,0.6776,0.0709,0.0219,105.833,9.45
+20261205T040804Z_zenodo_road_damage_test_yolo_road_hazard_e49d3d,yolo_road_hazard,zenodo_road_damage,test,pothole,161,18,18,143,0.5,0.1118,0.1827,0.6941,0.0873,0.0281,105.833,9.45
+20261205T040804Z_zenodo_road_damage_test_yolo_road_hazard_e49d3d,yolo_road_hazard,zenodo_road_damage,test,road_crack,286,19,6,266,0.76,0.0667,0.1226,0.662,0.0545,0.0156,105.833,9.45

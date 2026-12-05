@@ -1,0 +1,396 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>SafeRoute — Track 2 Solution Deck</title>
+<style>
+  @page {
+    size: 13.333in 7.5in;
+    margin: 0;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+    color: #0f172a;
+    background: #ffffff;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  .slide {
+    width: 13.333in;
+    height: 7.5in;
+    padding: 0.48in 0.6in;
+    page-break-after: always;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    background: #f8fafc;
+  }
+  .slide:last-child { page-break-after: auto; }
+  .slide.dark {
+    background: linear-gradient(135deg, #0f172a 0%, #14181f 60%, #1e3a5f 100%);
+    color: #f8fafc;
+  }
+  .tag {
+    display: inline-block;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #1e6fbf;
+    background: #e0f2fe;
+    padding: 5px 12px;
+    border-radius: 999px;
+    margin-bottom: 12px;
+    width: fit-content;
+  }
+  .slide.dark .tag {
+    background: rgba(232, 131, 42, 0.2);
+    color: #fbbf24;
+  }
+  h1 { font-size: 46px; line-height: 1.12; font-weight: 800; letter-spacing: -0.02em; }
+  h2 { font-size: 30px; line-height: 1.18; font-weight: 800; color: #0f172a; margin-bottom: 14px; }
+  .slide.dark h2 { color: #f8fafc; }
+  .subtitle { font-size: 20px; color: #cbd5e1; margin-top: 14px; max-width: 9.5in; line-height: 1.45; }
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; flex: 1; align-items: stretch; }
+  .grid3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 18px; flex: 1; align-items: stretch; }
+  .card {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+    padding: 20px 22px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    gap: 12px;
+  }
+  .card .badge { margin-top: auto; width: fit-content; }
+  .card h3 { font-size: 17px; font-weight: 700; color: #0f172a; margin-bottom: 8px; }
+  .card p, .card li { font-size: 14px; line-height: 1.5; color: #334155; }
+  ul { padding-left: 18px; }
+  li { margin-bottom: 6px; }
+  .kpi-row { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-bottom: 16px; }
+  .kpi {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 14px 16px;
+  }
+  .kpi .lbl { font-size: 12px; color: #64748b; font-weight: 600; }
+  .kpi .val { font-size: 28px; font-weight: 800; color: #1e6fbf; margin-top: 4px; }
+  .kpi .val.orange { color: #e8832a; }
+  .kpi .val.green { color: #15803d; }
+  .kpi .sub { font-size: 11px; color: #64748b; margin-top: 2px; }
+  table { width: 100%; border-collapse: collapse; font-size: 13px; background: #fff; border-radius: 10px; overflow: hidden; }
+  th { background: #14181f; color: #f8fafc; text-align: left; padding: 9px 11px; font-weight: 600; }
+  td { padding: 8px 11px; border-bottom: 1px solid #e2e8f0; color: #1e293b; }
+  tr:last-child td { border-bottom: none; }
+  .badge {
+    display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 11px; font-weight: 700;
+  }
+  .b-green { background: #dcfce7; color: #166534; }
+  .b-amber { background: #fef3c7; color: #92400e; }
+  .b-red { background: #fee2e2; color: #991b1b; }
+  .b-blue { background: #dbeafe; color: #1e40af; }
+  .imgbox {
+    background: #0f172a; border-radius: 10px; overflow: hidden; border: 1px solid #cbd5e1;
+    display: flex; align-items: center; justify-content: center;
+  }
+  .imgbox img { width: 100%; height: auto; display: block; max-height: 2.85in; object-fit: contain; }
+  .footer {
+    position: absolute; bottom: 0.24in; left: 0.6in; right: 0.6in;
+    display: flex; justify-content: space-between; font-size: 11px; color: #64748b;
+  }
+  .slide.dark .footer { color: #94a3b8; }
+  code { background: #f1f5f9; padding: 1px 5px; border-radius: 4px; font-size: 12px; color: #0f172a; }
+  .accent-bar { width: 84px; height: 5px; background: #e8832a; border-radius: 4px; margin: 18px 0; }
+</style>
+</head>
+<body>
+
+<!-- SLIDE 1: TITLE -->
+<section class="slide dark">
+  <div class="tag">Innodata AI Hackathon · Track 2: Visual Task Factory</div>
+  <h1>Safe<span style="color:#e8832a">Route</span>: Visual Task Factory &amp; Hazard Evaluation</h1>
+  <div class="accent-bar"></div>
+  <p class="subtitle">
+    Automated synthetic + real-world task generation, independent ground-truth verification, and CPU-reproducible model benchmarking for <strong>Pedestrian Road-Surface Hazard Assessment</strong>.
+  </p>
+  <div style="margin-top:auto; display:grid; grid-template-columns:repeat(3,1fr); gap:16px; margin-bottom:26px;">
+    <div style="background:rgba(255,255,255,0.06); border:1px solid rgba(255,255,255,0.14); border-radius:12px; padding:14px 16px;">
+      <div style="font-size:12px; color:#94a3b8;">VISUAL PROBLEM</div>
+      <div style="font-size:15px; font-weight:700; margin-top:4px;">Road-Surface Pothole &amp; Crack Detection + VQA</div>
+    </div>
+    <div style="background:rgba(255,255,255,0.06); border:1px solid rgba(255,255,255,0.14); border-radius:12px; padding:14px 16px;">
+      <div style="font-size:12px; color:#94a3b8;">REAL-WORLD BENCHMARK</div>
+      <div style="font-size:15px; font-weight:700; margin-top:4px;">2,009 Street Images · 1,088 Test VQA Tasks</div>
+    </div>
+    <div style="background:rgba(255,255,255,0.06); border:1px solid rgba(255,255,255,0.14); border-radius:12px; padding:14px 16px;">
+      <div style="font-size:12px; color:#94a3b8;">REAL-WORLD APPLICATION</div>
+      <div style="font-size:15px; font-weight:700; margin-top:4px;">Accessibility-Aware SafeRoute Walking App</div>
+    </div>
+  </div>
+  <div class="footer">
+    <span>SafeRoute Track 2 Submission</span>
+    <span>Slide 1 / 8</span>
+  </div>
+</section>
+
+<!-- SLIDE 2: WHY THIS VISUAL PROBLEM MATTERS -->
+<section class="slide">
+  <div class="tag">1 · Problem Motivation</div>
+  <h2>Why Pedestrian Road-Surface Assessment Needs Rigorous Visual AI Evaluation</h2>
+  <div class="grid2">
+    <div class="card">
+      <div>
+        <h3>Real-World Safety &amp; Accessibility Stakes</h3>
+        <ul>
+          <li><strong>Vulnerable pedestrians</strong> (wheelchair users, elderly walkers, night commuters) face fall and mobility risks from potholes and severely cracked pavements.</li>
+          <li><strong>Deploying unverified CV models</strong> directly into civic routing causes two failures: false positives (routing pedestrians away over harmless shadows/manholes) and false negatives (missed hazards).</li>
+          <li><strong>Taxonomy Discipline:</strong> Benchmark evaluation strictly targets ground-truth supported visual classes (<code>pothole</code>, <code>road_crack</code>), keeping non-annotated app classes (<code>open_drain</code>, <code>streetlight_issue</code>, <code>obstruction</code>) separate.</li>
+        </ul>
+      </div>
+      <div style="background:#fff7ed; border:1px solid #fed7aa; border-radius:10px; padding:12px; font-size:13px; color:#9a3412;">
+        <strong>Key Finding:</strong> Our classical OpenCV baseline scored <code>0.500 mAP@0.5</code> on synthetic blobs—yet collapsed to <strong><code>0.000 mAP@0.5</code></strong> on 302 real street images!
+      </div>
+    </div>
+    <div class="card">
+      <h3>Synthetic Fixture vs. Real Street Complexity</h3>
+      <div class="grid2" style="gap:12px; flex:0;">
+        <div>
+          <div class="imgbox"><img src="../sample_images/synthetic_pothole.jpg" alt="Synthetic sample" /></div>
+          <p style="font-size:12px; margin-top:6px; color:#475569;"><strong>Synthetic Dev Fixture:</strong> Clean dark ellipse; useful for unit tests, not real accuracy proof.</p>
+        </div>
+        <div>
+          <div class="imgbox"><img src="../evidence/runs/20261205T040804Z_zenodo_road_damage_test_yolo_road_hazard_e49d3d/visualizations/correct_detections__vlcsnap-00064.jpg" alt="Real street detection" /></div>
+          <p style="font-size:12px; margin-top:6px; color:#475569;"><strong>Real Street Scene (Zenodo):</strong> Shadows, lane paint, manholes, oblique camera angle.</p>
+        </div>
+      </div>
+      <p style="font-size:13px; margin-top:10px;">SafeRoute prevents "synthetic overfitting" by verifying models on <strong>both</strong> parametric synthetic challenges and session-grouped real street imagery.</p>
+    </div>
+  </div>
+  <div class="footer">
+    <span>SafeRoute · Automated Detection &amp; Evaluation of Road-Surface Hazards</span>
+    <span>Slide 2 / 8</span>
+  </div>
+</section>
+
+<!-- SLIDE 3: VISUAL TASK FACTORY -->
+<section class="slide">
+  <div class="tag">2 · Visual Task Factory &amp; Independent Verification</div>
+  <h2>Generating Verifiable Visual Tasks Independent of Evaluated Models</h2>
+  <div class="kpi-row">
+    <div class="kpi"><div class="lbl">Real Dataset (CC-BY-4.0)</div><div class="val">2,009</div><div class="sub">Images · 3,779 hazard boxes</div></div>
+    <div class="kpi"><div class="lbl">Capture-Session Groups</div><div class="val green">66</div><div class="sub">0 cross-split frame leakage</div></div>
+    <div class="kpi"><div class="lbl">Generated Test VQA Tasks</div><div class="val orange">1,088</div><div class="sub">From 302 locked test images</div></div>
+    <div class="kpi"><div class="lbl">Synthetic Dev Tasks</div><div class="val">19</div><div class="sub">6 condition-varied test frames</div></div>
+  </div>
+  <div class="grid2">
+    <div class="card">
+      <h3>4 Verifiable Visual Task Families (<code>task_factory.py</code>)</h3>
+      <ul>
+        <li><strong>Hazard Presence</strong> (<em>302 tasks</em>): Binary visual check (<code>yes</code>/<code>no</code>) requiring surface inspection vs. 352 clean/manhole-only frames.</li>
+        <li><strong>Hazard Counting</strong> (<em>302 tasks</em>): Exact integer count of distinct potholes in frame.</li>
+        <li><strong>Dominant Hazard Type</strong> (<em>298 tasks</em>): Which hazard covers the largest pixel area (<code>pothole</code>, <code>road_crack</code>, <code>none</code>; &ge;1.25&times; dominance margin).</li>
+        <li><strong>Spatial Quadrant</strong> (<em>186 tasks</em>): Locating largest hazard center (<code>top-left</code>..<code>bottom-right</code>; excludes 5% midline edge cases).</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Independent Ground-Truth &amp; Anti-Leakage Guarantees</h3>
+      <ul>
+        <li><strong>Independent Oracle:</strong> Reference answers are computed deterministically from ground-truth bounding-box geometry in <code>dataset_manifest.json</code>—never using any evaluated model.</li>
+        <li><strong>Format &amp; Integrity Checks:</strong> Converts YOLO (box + 9-token polygon), COCO, and Pascal VOC/RDD2022 XMLs; detects missing/corrupt images and MD5 duplicates.</li>
+        <li><strong>Session-Aware Splitting:</strong> Groups GoPro/smartphone sequences (<code>train=1,406</code>, <code>val=301</code>, locked <code>test=302</code>) so near-identical video frames never leak into <code>test</code>.</li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer">
+    <span>Dataset: Zenodo Road Damage (DOI 10.5281/zenodo.17834373) + Sample Synthetic Fixture</span>
+    <span>Slide 3 / 8</span>
+  </div>
+</section>
+
+<!-- SLIDE 4: ARCHITECTURE -->
+<section class="slide">
+  <div class="tag">3 · System Architecture</div>
+  <h2>Modular Visual Evaluation Pipeline Connected to SafeRoute</h2>
+  <div class="grid3">
+    <div class="card">
+      <h3>1. Dataset &amp; Task Factory</h3>
+      <ul>
+        <li><code>taxonomy.py</code>: Benchmark vs. app class mapping</li>
+        <li><code>dataset.py</code>: Importers, MD5 dedup, condition derivation (lighting, blur, contrast, res)</li>
+        <li><code>task_factory.py</code>: Verifiable VQA task generator &amp; scorer</li>
+      </ul>
+      <span class="badge b-blue">Deterministic &amp; Schema-Validated</span>
+    </div>
+    <div class="card">
+      <h3>2. Model Interface &amp; Metrics</h3>
+      <ul>
+        <li><code>models.py</code>: Unified <code>BaseHazardDetector</code> for OpenCV baseline &amp; CPU/GPU YOLOv8n</li>
+        <li><code>metrics.py</code>: Strict 1-to-1 greedy IoU matching, AP, mAP@0.5, mAP@0.5:0.95, confusion matrix</li>
+        <li><code>analysis.py</code> &amp; <code>experiments.py</code>: Condition stratification, visualizations, JSON/CSV/MD runs</li>
+      </ul>
+      <span class="badge b-green">No Double-Counting · Reproducible</span>
+    </div>
+    <div class="card">
+      <h3>3. Full-Stack SafeRoute App</h3>
+      <ul>
+        <li><strong>Backend:</strong> FastAPI + SQLAlchemy (SQLite/PostGIS) + <code>/api/eval/*</code> &amp; CLI (8 commands)</li>
+        <li><strong>Frontend:</strong> React + Tailwind + Leaflet + <strong>AI Model Evaluation</strong> tab (Sub-tabs A–G)</li>
+        <li><strong>Human-in-the-Loop:</strong> Low-confidence detections gated for verification</li>
+      </ul>
+      <span class="badge b-amber">21/21 Pytest Tests Passing</span>
+    </div>
+  </div>
+  <div class="footer">
+    <span>Codebase: backend/app/vision/ · frontend/src/components/EvaluationTab.jsx</span>
+    <span>Slide 4 / 8</span>
+  </div>
+</section>
+
+<!-- SLIDE 5: EXPERIMENTAL RESULTS -->
+<section class="slide">
+  <div class="tag">4 · Actual Benchmark Results</div>
+  <h2>Head-to-Head Evaluation on Locked 302-Image Test Split (447 GT Boxes)</h2>
+  <div class="grid2">
+    <div class="card">
+      <h3>Object Detection &amp; Visual QA Comparison</h3>
+      <table>
+        <thead>
+          <tr><th>Model</th><th>Precision</th><th>Recall</th><th>mAP@0.5</th><th>FP / FN</th><th>VQA Acc (1,088)</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>OpenCV Baseline</strong><br/><span style="font-size:11px;color:#64748b">Classical CV (6.1 ms/img)</span></td>
+            <td>0.000</td><td>0.000</td><td>0.000</td><td>77 / 447</td><td><strong>29.2%</strong><br/><span style="font-size:11px">Quad: 3.2%</span></td>
+          </tr>
+          <tr>
+            <td><strong>YOLOv8n (CPU, 8 ep)</strong><br/><span style="font-size:11px;color:#64748b">Trained ML (105.8 ms/img)</span></td>
+            <td><strong>0.607</strong></td><td><strong>0.083</strong></td><td><strong>0.071</strong></td><td><strong>24 / 409</strong></td><td><strong>37.1%</strong><br/><span style="font-size:11px">Quad: 16.1%</span></td>
+          </tr>
+          <tr>
+            <td><strong>Gemini / OpenAI VLM</strong><br/><span style="font-size:11px;color:#64748b">Frontier Multimodal API</span></td>
+            <td colspan="5"><span class="badge b-amber">Ready via GEMINI_API_KEY / VLM_API_KEY (honestly marked unavailable without key)</span></td>
+          </tr>
+        </tbody>
+      </table>
+      <div style="margin-top:10px; font-size:13px; color:#334155;">
+        <strong>Per-class YOLOv8n:</strong> <code>pothole</code> Precision 50.0% / AP@0.5 0.0873 · <code>road_crack</code> Precision <strong>76.0%</strong> / AP@0.5 0.0545 · Mean matched IoU <strong>0.678</strong> · VQA Counting <strong>63.6%</strong>.
+      </div>
+    </div>
+    <div class="card">
+      <h3>YOLOv8n Training &amp; Validation Curves (8 Epochs, CPU, <code>imgsz=416</code>)</h3>
+      <div class="imgbox" style="background:#fff;"><img src="../evidence/models/zenodo_road_damage_yolov8n/results.png" alt="Training curves" style="max-height:3.2in;" /></div>
+      <p style="font-size:12px; color:#475569; margin-top:8px;">Trained strictly on <code>train=1,406</code> / <code>val=301</code> (test=302 excluded). Validation mAP@0.5 reached 0.151 before locked test evaluation.</p>
+    </div>
+  </div>
+  <div class="footer">
+    <span>Evidence: evidence/comparisons/comparison_20261205T040838Z_016d33.json &amp; evidence/vqa_runs/</span>
+    <span>Slide 5 / 8</span>
+  </div>
+</section>
+
+<!-- SLIDE 6: ERROR & ROBUSTNESS ANALYSIS -->
+<section class="slide">
+  <div class="tag">5 · Robustness &amp; Error Analysis</div>
+  <h2>Where Detectors Succeed and Fail on Real Street Imagery</h2>
+  <div class="grid2">
+    <div class="card">
+      <h3>Visual Failure Comparison Examples (GT Green vs. Pred Orange/Red)</h3>
+      <div class="grid2" style="gap:10px; flex:0;">
+        <div>
+          <div class="imgbox"><img src="../evidence/runs/20261205T040804Z_zenodo_road_damage_test_yolo_road_hazard_e49d3d/visualizations/false_positives__vlcsnap-00065.jpg" alt="False Positive example" /></div>
+          <p style="font-size:11px; margin-top:4px; color:#991b1b;"><strong>False Positive:</strong> Road texture/class mismatch under oblique angle.</p>
+        </div>
+        <div>
+          <div class="imgbox"><img src="../evidence/runs/20261205T040804Z_zenodo_road_damage_test_yolo_road_hazard_e49d3d/visualizations/false_negatives__20250223_104730.jpg" alt="False Negative example" /></div>
+          <p style="font-size:11px; margin-top:4px; color:#92400e;"><strong>False Negative:</strong> Small/distant cracks missed by 8-epoch CPU model.</p>
+        </div>
+      </div>
+      <ul style="margin-top:10px;">
+        <li><strong>Classical Baseline Failure:</strong> 70 false potholes triggered by shadows &amp; manholes; fixed full-frame crack box never reaches IoU 0.50.</li>
+        <li><strong>CPU Budget Trade-off:</strong> YOLOv8n cut false alarms 3.2&times; (24 vs. 77) with 60.7% precision, but recall is 8.3% (<code>large</code> 18.8% vs. <code>medium</code> 6.1%).</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Condition Stratification (No Invented Labels)</h3>
+      <table>
+        <thead><tr><th>Condition Slice</th><th>Test GT</th><th>YOLO TP</th><th>Precision</th><th>Recall</th></tr></thead>
+        <tbody>
+          <tr><td><code>daylight_normal</code></td><td>441</td><td>36</td><td>64.3%</td><td>8.2%</td></tr>
+          <tr><td><code>low_light</code></td><td>6</td><td>1</td><td>20.0%</td><td>16.7%</td></tr>
+          <tr><td><code>high_contrast</code></td><td>413</td><td>36</td><td>62.1%</td><td>8.7%</td></tr>
+          <tr><td><code>hazard_size: large</code></td><td>48</td><td>9</td><td>—</td><td><strong>18.8%</strong></td></tr>
+          <tr><td><code>hazard_size: small</code></td><td>152</td><td>13</td><td>—</td><td>8.6%</td></tr>
+          <tr><td><code>occlusion</code> / <code>viewpoint</code></td><td colspan="4"><span class="badge b-amber">Marked Unavailable (not annotated in Zenodo source)</span></td></tr>
+        </tbody>
+      </table>
+      <p style="font-size:13px; color:#334155; margin-top:10px;">Unannotated semantic slices are transparently flagged as <code>unavailable</code> with documented annotation instructions rather than fabricated.</p>
+    </div>
+  </div>
+  <div class="footer">
+    <span>Evidence: evidence/runs/.../failure_analysis.md &amp; visualizations/</span>
+    <span>Slide 6 / 8</span>
+  </div>
+</section>
+
+<!-- SLIDE 7: SAFEROUTE INTEGRATION -->
+<section class="slide">
+  <div class="tag">6 · Real-World Application Integration</div>
+  <h2>Responsible AI Deployment Inside SafeRoute Pedestrian Routing</h2>
+  <div class="grid2">
+    <div class="card">
+      <h3>Human-in-the-Loop Verification &amp; Separation</h3>
+      <ul>
+        <li><strong>Report Provenance:</strong> Every civic report stores <code>model_name</code>, <code>model_version</code>, <code>ai_detected</code>, <code>confidence</code>, and <code>review_status</code> (<code>verified</code>, <code>needs_review</code>, <code>manual</code>).</li>
+        <li><strong>Low-Confidence Gate:</strong> Predictions below 60% confidence cannot enter public routing without explicit user/authority confirmation.</li>
+        <li><strong>Evaluation Isolation:</strong> Benchmark datasets and evaluation predictions are strictly isolated from the public citizen <code>reports</code> database.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Accessibility-Weighted Walking Risk Routing</h3>
+      <ul>
+        <li><strong>Profiles:</strong> Tailored hazard multipliers for <code>default</code>, <code>wheelchair</code>, <code>elderly</code>, and <code>night</code> pedestrians over OSRM walking routes + offline fallback.</li>
+        <li><strong>Civic Authority Dashboard:</strong> 110 m hotspot grid prioritization, AI-vs-manual report badges, and one-click verification/resolution workflows.</li>
+        <li><strong>Honest Risk Framing:</strong> Route scores explicitly communicate <em>estimated reported infrastructure-hazard risk</em>—never crime risk or personal safety guarantees.</li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer">
+    <span>SafeRoute Full Stack: FastAPI · SQLite/PostGIS · Leaflet · OSRM</span>
+    <span>Slide 7 / 8</span>
+  </div>
+</section>
+
+<!-- SLIDE 8: REPRODUCIBILITY & ROADMAP -->
+<section class="slide dark">
+  <div class="tag">7 · Reproducibility, Testing &amp; Next Steps</div>
+  <h2>Reproducible CLI, 21 Automated Tests &amp; Future Roadmap</h2>
+  <div class="grid2" style="margin-top:10px;">
+    <div style="background:rgba(255,255,255,0.06); border:1px solid rgba(255,255,255,0.14); border-radius:12px; padding:18px 20px;">
+      <h3 style="color:#fbbf24; margin-bottom:10px;">100% Reproducible CLI &amp; Verified Test Suite</h3>
+      <ul style="color:#e2e8f0; font-size:14px; line-height:1.55;">
+        <li><strong>8 CLI Subcommands:</strong> <code>prepare-dataset</code>, <code>validate-dataset</code>, <code>infer</code>, <code>evaluate</code>, <code>compare</code>, <code>report</code>, <code>generate-tasks</code>, <code>eval-vqa</code>.</li>
+        <li><strong>21/21 Pytest Tests Passing:</strong> Bbox conversions, YOLO/VOC parsers, MD5/group split integrity, 1-to-1 IoU matching, AP/mAP, confusion matrix, missing-weights handling, VQA generation, and API endpoints.</li>
+        <li><strong>One-Click Exports:</strong> JSON, CSV, Markdown reports, and comparison renders in <code>evidence/</code>.</li>
+      </ul>
+    </div>
+    <div style="background:rgba(255,255,255,0.06); border:1px solid rgba(255,255,255,0.14); border-radius:12px; padding:18px 20px;">
+      <h3 style="color:#38bdf8; margin-bottom:10px;">Scaling Up After Prototype Stage</h3>
+      <ul style="color:#e2e8f0; font-size:14px; line-height:1.55;">
+        <li><strong>GPU Full Training:</strong> Train YOLOv8s/YOLOv8m for 50 epochs at <code>640px</code> on multi-country RDD2022 (<code>CC-BY-4.0</code>) to raise small-crack recall.</li>
+        <li><strong>Frontier Multimodal Benchmark:</strong> Evaluate Gemini &amp; GPT-4o Vision via built-in <code>vlm_gemini</code> / <code>vlm_openai</code> adapters on the 1,088-task Visual Task Factory suite.</li>
+        <li><strong>Richer Condition Metadata:</strong> Add pedestrian-angle vs. dashcam viewpoint and occlusion tags to complete robustness slices.</li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer">
+    <span>Thank You · SafeRoute — Track 2 Visual Task Factory</span>
+    <span>Slide 8 / 8</span>
+  </div>
+</section>
+
+</body>
+</html>

@@ -1,0 +1,10 @@
+node_modules/
+__pycache__/
+.venv/
+*.db
+backend/uploads/
+backend/runs_train/
+backend/yolov8n.pt
+datasets/zenodo_road_damage/
+evidence/models/*/weights/
+.pytest_cache/

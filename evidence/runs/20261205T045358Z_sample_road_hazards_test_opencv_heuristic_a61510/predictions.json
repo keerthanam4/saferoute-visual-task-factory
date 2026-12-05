@@ -1,0 +1,313 @@
+{
+  "run_id": "20261205T045358Z_sample_road_hazards_test_opencv_heuristic_a61510",
+  "model_id": "opencv_heuristic",
+  "dataset_id": "sample_road_hazards",
+  "split": "test",
+  "predictions_by_image": {
+    "loc_02_a": [
+      {
+        "class_name": "road_crack",
+        "raw_label": "broken_footpath",
+        "confidence": 0.44,
+        "bbox_xyxy": [
+          0.0,
+          108.0,
+          480.0,
+          360.0
+        ],
+        "area_ratio": 0.285,
+        "severity_estimate": 2
+      }
+    ],
+    "loc_02_b": [
+      {
+        "class_name": "road_crack",
+        "raw_label": "broken_footpath",
+        "confidence": 0.46,
+        "bbox_xyxy": [
+          0.0,
+          108.0,
+          480.0,
+          360.0
+        ],
+        "area_ratio": 0.316,
+        "severity_estimate": 2
+      }
+    ],
+    "loc_03_a": [
+      {
+        "class_name": "pothole",
+        "raw_label": "pothole",
+        "confidence": 0.85,
+        "bbox_xyxy": [
+          157.0,
+          266.0,
+          294.0,
+          354.0
+        ],
+        "area_ratio": 0.03,
+        "severity_estimate": 1
+      }
+    ],
+    "loc_03_b": [],
+    "loc_08_a": [
+      {
+        "class_name": "pothole",
+        "raw_label": "pothole",
+        "confidence": 0.75,
+        "bbox_xyxy": [
+          273.0,
+          288.0,
+          333.0,
+          338.0
+        ],
+        "area_ratio": 0.0074,
+        "severity_estimate": 1
+      }
+    ],
+    "loc_08_b": [
+      {
+        "class_name": "pothole",
+        "raw_label": "pothole",
+        "confidence": 0.85,
+        "bbox_xyxy": [
+          194.0,
+          254.0,
+          417.0,
+          406.0
+        ],
+        "area_ratio": 0.0853,
+        "severity_estimate": 2
+      }
+    ]
+  },
+  "per_image_matches": {
+    "loc_02_a": {
+      "matched_pairs": [],
+      "wrong_class_pairs": [],
+      "false_positives": [
+        {
+          "pred": {
+            "class_name": "road_crack",
+            "raw_label": "broken_footpath",
+            "confidence": 0.44,
+            "bbox_xyxy": [
+              0.0,
+              108.0,
+              480.0,
+              360.0
+            ],
+            "area_ratio": 0.285,
+            "severity_estimate": 2
+          },
+          "reason": "background_fp",
+          "max_same_class_iou": 0.281,
+          "other_class_iou": 0.0
+        }
+      ],
+      "false_negatives": [
+        {
+          "gt": {
+            "class_name": "road_crack",
+            "bbox_xyxy": [
+              120.0,
+              240.0,
+              520.0,
+              430.0
+            ],
+            "raw_class": "road_crack",
+            "area_px": 76000.0,
+            "size_bucket": "large",
+            "occluded": null,
+            "viewpoint": null
+          },
+          "gt_index": 0
+        }
+      ]
+    },
+    "loc_02_b": {
+      "matched_pairs": [],
+      "wrong_class_pairs": [],
+      "false_positives": [
+        {
+          "pred": {
+            "class_name": "road_crack",
+            "raw_label": "broken_footpath",
+            "confidence": 0.46,
+            "bbox_xyxy": [
+              0.0,
+              108.0,
+              480.0,
+              360.0
+            ],
+            "area_ratio": 0.316,
+            "severity_estimate": 2
+          },
+          "reason": "background_fp",
+          "max_same_class_iou": 0.2623,
+          "other_class_iou": 0.0
+        }
+      ],
+      "false_negatives": [
+        {
+          "gt": {
+            "class_name": "road_crack",
+            "bbox_xyxy": [
+              90.0,
+              250.0,
+              540.0,
+              440.0
+            ],
+            "raw_class": "road_crack",
+            "area_px": 85500.0,
+            "size_bucket": "large",
+            "occluded": null,
+            "viewpoint": null
+          },
+          "gt_index": 0
+        }
+      ]
+    },
+    "loc_03_a": {
+      "matched_pairs": [
+        {
+          "pred": {
+            "class_name": "pothole",
+            "raw_label": "pothole",
+            "confidence": 0.85,
+            "bbox_xyxy": [
+              157.0,
+              266.0,
+              294.0,
+              354.0
+            ],
+            "area_ratio": 0.03,
+            "severity_estimate": 1
+          },
+          "gt": {
+            "class_name": "pothole",
+            "bbox_xyxy": [
+              160.0,
+              270.0,
+              290.0,
+              350.0
+            ],
+            "raw_class": "pothole",
+            "area_px": 10400.0,
+            "size_bucket": "large",
+            "occluded": null,
+            "viewpoint": null
+          },
+          "gt_index": 0,
+          "iou": 0.8626,
+          "class_name": "pothole"
+        }
+      ],
+      "wrong_class_pairs": [],
+      "false_positives": [],
+      "false_negatives": [
+        {
+          "gt": {
+            "class_name": "road_crack",
+            "bbox_xyxy": [
+              360.0,
+              250.0,
+              580.0,
+              420.0
+            ],
+            "raw_class": "road_crack",
+            "area_px": 37400.0,
+            "size_bucket": "large",
+            "occluded": null,
+            "viewpoint": null
+          },
+          "gt_index": 1
+        }
+      ]
+    },
+    "loc_03_b": {
+      "matched_pairs": [],
+      "wrong_class_pairs": [],
+      "false_positives": [],
+      "false_negatives": []
+    },
+    "loc_08_a": {
+      "matched_pairs": [
+        {
+          "pred": {
+            "class_name": "pothole",
+            "raw_label": "pothole",
+            "confidence": 0.75,
+            "bbox_xyxy": [
+              273.0,
+              288.0,
+              333.0,
+              338.0
+            ],
+            "area_ratio": 0.0074,
+            "severity_estimate": 1
+          },
+          "gt": {
+            "class_name": "pothole",
+            "bbox_xyxy": [
+              280.0,
+              295.0,
+              325.0,
+              330.0
+            ],
+            "raw_class": "pothole",
+            "area_px": 1575.0,
+            "size_bucket": "medium",
+            "occluded": null,
+            "viewpoint": null
+          },
+          "gt_index": 0,
+          "iou": 0.525,
+          "class_name": "pothole"
+        }
+      ],
+      "wrong_class_pairs": [],
+      "false_positives": [],
+      "false_negatives": []
+    },
+    "loc_08_b": {
+      "matched_pairs": [
+        {
+          "pred": {
+            "class_name": "pothole",
+            "raw_label": "pothole",
+            "confidence": 0.85,
+            "bbox_xyxy": [
+              194.0,
+              254.0,
+              417.0,
+              406.0
+            ],
+            "area_ratio": 0.0853,
+            "severity_estimate": 2
+          },
+          "gt": {
+            "class_name": "pothole",
+            "bbox_xyxy": [
+              190.0,
+              250.0,
+              420.0,
+              410.0
+            ],
+            "raw_class": "pothole",
+            "area_px": 36800.0,
+            "size_bucket": "large",
+            "occluded": null,
+            "viewpoint": null
+          },
+          "gt_index": 0,
+          "iou": 0.9211,
+          "class_name": "pothole"
+        }
+      ],
+      "wrong_class_pairs": [],
+      "false_positives": [],
+      "false_negatives": []
+    }
+  }
+}
